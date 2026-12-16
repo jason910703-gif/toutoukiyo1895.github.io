@@ -1,0 +1,11 @@
+import pathlib
+s = pathlib.Path("editor.js").read_text(encoding="utf-8")
+i = s.find("save-folder")
+print(s[i:])
+print("---GALLERY---")
+a = pathlib.Path("app.js").read_text(encoding="utf-8")
+j = a.find("function imagesOf")
+print(a[j:j+1800])
+print("---ARTICLE---")
+k = a.find("function articleGallery")
+print(a[k:k+2200])

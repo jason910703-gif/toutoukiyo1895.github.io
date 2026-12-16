@@ -15,31 +15,55 @@ const safeImg=x=>{
 };
 const safeURL=x=>{try{const u=new URL(x);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
 const source=x=>safeURL(x)?'<a href="'+e(safeURL(x))+'" target="_blank" rel="noopener noreferrer">'+e(x)+'</a>':e(x||'尚未填寫');
-const coverOf=i=>i.coverRecordId?records.find(r=>r.id===i.coverRecordId)?.image||'':i.cover;
+// 新格式 images: [{src, credit, caption}]；舊 image/imageCredit 不必轉換。
+function recordImages(r){
+ if(!r)return [];
+ const list=Array.isArray(r.images)?r.images.filter(x=>x&&safeImg(x.src)).map(x=>({src:safeImg(x.src),credit:String(x.credit??''),caption:String(x.caption??'')})):[];
+ return list.length?list:(safeImg(r.image)?[{src:safeImg(r.image),credit:String(r.imageCredit??''),caption:''}]:[]);
+}
+const recordCover=r=>recordImages(r)[0]?.src||'';
+const coverOf=i=>i.coverRecordId?recordCover(records.find(r=>r.id===i.coverRecordId)):i.cover;
+function shuffled(items,random=Math.random){
+ const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a;
+}
+function homeOrder(items){
+ const order=shuffled(items),pictured=order.filter(recordCover);
+ // 避免同一個瀏覽分頁連續回首頁時，第一張又碰巧相同。
+ try{
+  const key='toutoukiyo:last-home-first',last=sessionStorage.getItem(key);
+  if(pictured.length>1&&pictured[0].id===last){
+   const other=pictured[1+Math.floor(Math.random()*(pictured.length-1))],a=order.indexOf(pictured[0]),b=order.indexOf(other);
+   [order[a],order[b]]=[order[b],order[a]];
+  }
+  const first=order.find(recordCover);if(first)sessionStorage.setItem(key,first.id);
+ }catch{/* 無法存取 sessionStorage 時仍保留隨機順序。 */}
+ return order;
+}
 const sorted=[...records].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 const categories=[...new Set(records.map(r=>r.category).filter(Boolean))];
 const badge=r=>r.demo?' <span class="demo">示範</span>':'';
-const picture=(r)=>safeImg(r.image)?'<img src="'+e(safeImg(r.image))+'" alt="'+e(r.title)+'" loading="lazy">':'<div class="placeholder">'+e(r.category||r.subtitle||'館藏')+'</div>';
+const picture=(r)=>recordCover(r)?'<img src="'+e(recordCover(r))+'" alt="'+e(r.title)+'" loading="lazy">':'<div class="placeholder">'+e(r.category||r.subtitle||'館藏')+'</div>';
 const card=r=>'<a class="record" href="'+href('record',r.id)+'"><div class="record-image">'+picture(r)+'</div><div class="record-body"><div class="meta">'+e(r.type==='photo'?'圖像館藏':'文章')+' · '+e(r.category)+badge(r)+'</div><h3>'+e(r.title)+'</h3><p>'+e(r.summary)+'</p></div></a>';
 const head=(label,title,desc)=>'<div class="page-title"><div class="eyebrow">'+e(label)+'</div><h1>'+e(title)+'</h1><p>'+e(desc)+'</p></div>';
 const sections=(title,desc,to)=>'<div class="section-head"><div><h2>'+e(title)+'</h2><p>'+e(desc)+'</p></div>'+(to?'<a href="'+to+'">查看全部 →</a>':'')+'</div>';
 let cleanup=null;
 // 首頁直接讀取同一份館藏，不建立第二份圖牆清單。
 function galleryTile(r, index){
- const img=safeImg(r.image);
+ const img=recordCover(r);
  return '<a class="gallery-tile" href="'+href('record',r.id)+'" aria-label="閱讀館藏：'+e(r.title)+'">'
  +'<div class="gallery-media"><img src="'+e(img)+'" alt="" '+(index<6?'loading="eager"':'loading="lazy"')+' decoding="async"><span class="gallery-image-error">圖片無法載入</span></div>'
  +'<div class="gallery-info"><div class="gallery-meta">'+e(r.category)+(r.period?' · '+e(r.period):'')+badge(r)+'</div><h2>'+e(r.title)+'</h2><span class="gallery-arrow" aria-hidden="true">↗</span></div></a>';
 }
 function home(){
+ const order=homeOrder(sorted);
  main.innerHTML='<section class="gallery-shell"><div class="gallery-heading"><div><p class="eyebrow">TAIHOKU · 1895—1945</p><h1>島都影像誌</h1></div><div class="gallery-heading-right"><p>循著影像，重訪臺北的歷史。</p><a class="gallery-link" href="#museum">瀏覽完整館藏 →</a></div></div>'
  +'<div class="gallery-toolbar"><label for="home-category">主題</label><select id="home-category"><option value="">全部館藏</option>'+categories.map(c=>'<option value="'+e(c)+'">'+e(c)+'</option>').join('')+'</select><input id="home-query" type="search" aria-label="搜尋首頁館藏" placeholder="搜尋館藏…"><span id="home-count" aria-live="polite"></span></div>'
  +'<div id="gallery-results"></div><div id="gallery-unpictured"></div></section>';
  const results=document.querySelector('#gallery-results'), unpictured=document.querySelector('#gallery-unpictured');
  function update(){
   const c=document.querySelector('#home-category').value,q=document.querySelector('#home-query').value.trim().toLowerCase();
-  const found=sorted.filter(r=>(!c||r.category===c)&&(!q||[r.title,r.category,r.period,r.summary,r.body,...(r.tags||[])].join(' ').toLowerCase().includes(q)));
-  const illustrated=found.filter(r=>safeImg(r.image)), other=found.filter(r=>!safeImg(r.image));
+  const found=order.filter(r=>(!c||r.category===c)&&(!q||[r.title,r.category,r.period,r.summary,r.body,...(r.tags||[])].join(' ').toLowerCase().includes(q)));
+  const illustrated=found.filter(recordCover), other=found.filter(r=>!recordCover(r));
   document.querySelector('#home-count').textContent=illustrated.length+' 筆影像館藏 / '+found.length+' 筆館藏';
   if(illustrated.length){
    results.innerHTML='<div class="gallery-masonry" style="--gallery-cols:'+Math.min(illustrated.length,4)+'">'+illustrated.map(galleryTile).join('')+'</div>';
@@ -60,11 +84,54 @@ function museum(){
  const update=()=>{const q=document.querySelector('#q').value.trim().toLowerCase(),c=document.querySelector('#category').value,t=document.querySelector('#type').value;const found=sorted.filter(r=>(!q||[r.title,r.summary,r.body,r.category,r.period,r.location?.name,...(r.tags||[])].join(' ').toLowerCase().includes(q))&&(!c||c===r.category)&&(!t||t===r.type)); document.querySelector('.count').textContent='共 '+found.length+' 筆館藏';document.querySelector('#results').innerHTML=found.length?found.map(card).join(''):'<p class="empty">未找到符合條件的館藏。</p>'};
  main.querySelectorAll('input,select').forEach(x=>x.addEventListener('input',update));update();
 }
+function articleGallery(r,photos){
+ if(!photos.length)return '';
+ const multi=photos.length>1;
+ return '<section class="article-gallery" aria-label="館藏照片"><div class="article-gallery-track" id="article-gallery-track" tabindex="0" aria-label="照片區，可左右滑動或使用方向鍵">'+photos.map((p,i)=>'<figure class="article-slide"><button type="button" class="article-image js-zoom" '+(i===0?'id="zoom" ':'')+'data-photo="'+i+'" aria-label="放大第 '+(i+1)+' 張照片"><img src="'+e(p.src)+'" alt="'+e(p.caption||r.title+'・圖片 '+(i+1))+'" loading="'+(i===0?'eager':'lazy')+'" decoding="async"><span>放大檢視 ⤢</span></button><figcaption class="photo-caption">'+(p.caption?'<p>'+e(p.caption)+'</p>':'')+'<p class="photo-credit">圖片來源：'+e(p.credit||'圖像來源待補')+'</p></figcaption></figure>').join('')+'</div>'
+ +(multi?'<div class="photo-navigation"><button class="btn" id="photo-prev" type="button" aria-label="上一張照片">← 上一張</button><span id="photo-count" aria-live="polite">1 / '+photos.length+'</span><button class="btn" id="photo-next" type="button" aria-label="下一張照片">下一張 →</button></div><div class="photo-thumbnails" aria-label="選擇照片">'+photos.map((p,i)=>'<button type="button" class="photo-thumb" data-photo-index="'+i+'" aria-label="第 '+(i+1)+' 張照片" aria-current="'+(i===0?'true':'false')+'"><img src="'+e(p.src)+'" alt="" loading="lazy"></button>').join('')+'</div>':'')+'</section>';
+}
+function setupGallery(r,photos){
+ if(!photos.length)return;
+ const track=document.querySelector('#article-gallery-track');
+ const dialog=document.querySelector('#lightbox');
+ track.querySelectorAll('.js-zoom').forEach(b=>b.onclick=()=>{
+  const p=photos[Number(b.dataset.photo)];dialog.querySelector('img').src=p.src;dialog.querySelector('img').alt=p.caption||r.title;
+  dialog.querySelector('p').textContent=[p.caption,p.credit||'圖像來源待補'].filter(Boolean).join(' — ');dialog.showModal();
+ });
+ if(photos.length<2)return;
+ const prev=document.querySelector('#photo-prev'),next=document.querySelector('#photo-next'),count=document.querySelector('#photo-count');
+ const thumbs=[...document.querySelectorAll('.photo-thumb')];
+ let current=0,requested=0,scrollTimer;
+ function update(i){
+  current=Math.max(0,Math.min(photos.length-1,i));count.textContent=(current+1)+' / '+photos.length;
+  prev.disabled=current===0;next.disabled=current===photos.length-1;
+  thumbs.forEach((b,j)=>b.setAttribute('aria-current',j===current?'true':'false'));
+ }
+ function go(i){
+  requested=Math.max(0,Math.min(photos.length-1,i));
+  clearTimeout(scrollTimer);
+  track.scrollTo({left:requested*track.clientWidth,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  update(requested);
+ }
+ track.addEventListener('scroll',()=>{
+  if(!track.clientWidth)return;
+  update(Math.round(track.scrollLeft/track.clientWidth));clearTimeout(scrollTimer);
+  scrollTimer=setTimeout(()=>{requested=current},120);
+ },{passive:true});
+ track.addEventListener('keydown',ev=>{
+  if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();go(requested+(ev.key==='ArrowLeft'?-1:1))}
+ });
+ prev.onclick=()=>go(requested-1);next.onclick=()=>go(requested+1);
+ thumbs.forEach((b,j)=>b.onclick=()=>go(j));
+ update(0);
+ // 跨頁時解除待執行的計時器。
+ cleanup=()=>clearTimeout(scrollTimer);
+}
 function record(id){
  const r=records.find(x=>x.id===id);if(!r)return notFound();
- const associated=issues.filter(i=>i.recordIds.includes(id));
- main.innerHTML='<div class="wrap"><div class="breadcrumb"><a href="#museum">數位博物館</a> / '+e(r.category)+'</div><div class="article-head"><div class="meta">'+e(r.type==='photo'?'圖像館藏':'文章')+' · '+e(r.period)+badge(r)+'</div><h1>'+e(r.title)+'</h1><p>'+e(r.summary)+'</p></div><div class="article-layout"><article>'+(safeImg(r.image)?'<button class="article-image" id="zoom"><img src="'+e(safeImg(r.image))+'" alt="'+e(r.title)+'"><span>放大檢視 ⤢</span></button><p class="caption">'+e(r.imageCredit||'圖像來源待補')+'</p>':'')+'<div class="prose">'+e(r.body)+'</div></article><aside class="aside"><h3>館藏資訊</h3><dl><dt>館藏編號</dt><dd>'+e(r.id)+'</dd><dt>年代</dt><dd>'+e(r.period)+'</dd><dt>分類</dt><dd>'+e(r.category)+'</dd><dt>收錄日期</dt><dd>'+e(r.date)+'</dd><dt>圖像及史料來源</dt><dd>'+e(r.imageCredit||'尚未填寫')+'<br>'+source(r.source)+'</dd><dt>參考文獻</dt><dd class="prose">'+e(r.references||'尚未填寫')+'</dd>'+(r.location?'<dt>相關地點</dt><dd><a href="'+href('map',r.id)+'">'+e(r.location.name)+' →</a><br><small>'+e(r.location.precision)+'</small></dd>':'')+'</dl><div class="tags">'+(r.tags||[]).map(t=>'<span class="tag">'+e(t)+'</span>').join('')+'</div><div class="related"><h3>收錄於主題雜誌</h3>'+(associated.length?associated.map(i=>'<p><a href="'+href('issue',i.id)+'">'+e(i.title)+' →</a></p>').join(''):'<p>尚未編入主題。</p>')+'</div></aside></div></div>';
- if(r.image&&document.querySelector('#zoom'))document.querySelector('#zoom').onclick=()=>{const d=document.querySelector('#lightbox');d.querySelector('img').src=safeImg(r.image);d.querySelector('img').alt=r.title;d.querySelector('p').textContent=r.imageCredit;d.showModal()};
+ const associated=issues.filter(i=>i.recordIds.includes(id)), photos=recordImages(r);
+ main.innerHTML='<div class="wrap"><div class="breadcrumb"><a href="#museum">數位博物館</a> / '+e(r.category)+'</div><div class="article-head"><div class="meta">'+e(r.type==='photo'?'圖像館藏':'文章')+' · '+e(r.period)+badge(r)+'</div><h1>'+e(r.title)+'</h1><p>'+e(r.summary)+'</p></div><div class="article-layout"><article>'+articleGallery(r,photos)+'<div class="prose">'+e(r.body)+'</div></article><aside class="aside"><h3>館藏資訊</h3><dl><dt>館藏編號</dt><dd>'+e(r.id)+'</dd><dt>年代</dt><dd>'+e(r.period)+'</dd><dt>分類</dt><dd>'+e(r.category)+'</dd><dt>收錄日期</dt><dd>'+e(r.date)+'</dd><dt>圖像及史料來源</dt><dd>'+(photos.length?photos.map((p,i)=>'<div>'+ (photos.length>1?'圖 '+(i+1)+'：':'')+e(p.credit||'尚未填寫')+'</div>').join(''):e(r.imageCredit||'尚未填寫'))+'<br>'+source(r.source)+'</dd><dt>參考文獻</dt><dd class="prose">'+e(r.references||'尚未填寫')+'</dd>'+(r.location?'<dt>相關地點</dt><dd><a href="'+href('map',r.id)+'">'+e(r.location.name)+' →</a><br><small>'+e(r.location.precision)+'</small></dd>':'')+'</dl><div class="tags">'+(r.tags||[]).map(t=>'<span class="tag">'+e(t)+'</span>').join('')+'</div><div class="related"><h3>收錄於主題雜誌</h3>'+(associated.length?associated.map(i=>'<p><a href="'+href('issue',i.id)+'">'+e(i.title)+' →</a></p>').join(''):'<p>尚未編入主題。</p>')+'</div></aside></div></div>';
+ setupGallery(r,photos);
 }
 function magazine(){
  main.innerHTML='<div class="wrap">'+head('THE JOURNAL','浮世雜誌','每本雜誌都是由館藏集合而成的主題選集，點選封面即可翻閱。')+'<div class="mag-grid">'+issues.map((i,n)=>'<a class="mag-item" href="'+href('issue',i.id)+'"><div class="mag-cover '+(n%2?'dark':'')+'"><div class="mast">島 都 浮 世</div><div class="issue-no"><span>第 '+e(i.number)+' 期</span><span>'+ (i.demo?'示範刊':'專題')+'</span></div><h2>'+e(i.title)+'</h2><div class="cover-img">'+picture({title:i.title,category:i.title,image:coverOf(i)})+'</div><div class="subtitle">'+e(i.subtitle)+'</div></div><p>'+e(i.description)+'</p></a>').join('')+'</div></div>';
@@ -72,7 +139,7 @@ function magazine(){
 function issue(id){
  const i=issues.find(x=>x.id===id);if(!i)return notFound();const items=i.recordIds.map(id=>records.find(r=>r.id===id)).filter(Boolean);let n=0;
  main.innerHTML='<div class="wrap"><div class="breadcrumb"><a href="#magazines">浮世雜誌</a> / 第 '+e(i.number)+' 期</div>'+head('THE JOURNAL · '+i.number,i.title,i.subtitle+' — '+i.description)+'<div id="reader"></div><div class="reader-nav"><button id="prev" class="btn">← 上一頁</button><span id="page" aria-live="polite"></span><button id="next" class="btn">下一頁 →</button></div><div class="toc" aria-label="雜誌目錄"><button data-page="0">封面／導讀</button>'+items.map((r,j)=>'<button data-page="'+(j+1)+'">'+e(r.title)+'</button>').join('')+'</div></div>';
- function update(){const r=items[n-1];document.querySelector('#reader').innerHTML='<div class="reader"><div class="left"><div class="eyebrow">島都浮世 · 第 '+e(i.number)+' 期</div><div class="record-image">'+picture(r||{title:i.title,category:i.title,image:coverOf(i)})+'</div><p class="caption">'+e(r?r.imageCredit||r.period:i.demo?'示範刊，非正式歷史研究成果。':i.subtitle)+'</p></div><div class="right"><div class="meta">'+(r?'館藏 '+n+' / '+items.length:'專題導讀')+'</div><h2>'+e(r?r.title:i.title)+'</h2><p>'+e(r?r.summary:i.description)+'</p>'+(r?'<a class="btn primary" href="'+href('record',r.id)+'">閱讀完整館藏 →</a>':items.length?'<button class="btn primary" id="start">開始翻閱 →</button>':'<p>尚未加入館藏。</p>')+'</div></div>';document.querySelector('#page').textContent=(n+1)+' / '+(items.length+1);document.querySelector('#prev').disabled=n===0;document.querySelector('#next').disabled=n===items.length;document.querySelectorAll('[data-page]').forEach(b=>{b.classList.toggle('active',+b.dataset.page===n);b.setAttribute('aria-current',+b.dataset.page===n?'page':'false')});const s=document.querySelector('#start');if(s)s.onclick=()=>{n=1;update()} }
+ function update(){const r=items[n-1];document.querySelector('#reader').innerHTML='<div class="reader"><div class="left"><div class="eyebrow">島都浮世 · 第 '+e(i.number)+' 期</div><div class="record-image">'+picture(r||{title:i.title,category:i.title,image:coverOf(i)})+'</div><p class="caption">'+e(r?recordImages(r)[0]?.credit||r.period:i.demo?'示範刊，非正式歷史研究成果。':i.subtitle)+'</p></div><div class="right"><div class="meta">'+(r?'館藏 '+n+' / '+items.length:'專題導讀')+'</div><h2>'+e(r?r.title:i.title)+'</h2><p>'+e(r?r.summary:i.description)+'</p>'+(r?'<a class="btn primary" href="'+href('record',r.id)+'">閱讀完整館藏 →</a>':items.length?'<button class="btn primary" id="start">開始翻閱 →</button>':'<p>尚未加入館藏。</p>')+'</div></div>';document.querySelector('#page').textContent=(n+1)+' / '+(items.length+1);document.querySelector('#prev').disabled=n===0;document.querySelector('#next').disabled=n===items.length;document.querySelectorAll('[data-page]').forEach(b=>{b.classList.toggle('active',+b.dataset.page===n);b.setAttribute('aria-current',+b.dataset.page===n?'page':'false')});const s=document.querySelector('#start');if(s)s.onclick=()=>{n=1;update()} }
  document.querySelector('#prev').onclick=()=>{n=Math.max(0,n-1);update()};document.querySelector('#next').onclick=()=>{n=Math.min(items.length,n+1);update()};document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{n=+b.dataset.page;update()});update();
 }
 let leafletPromise;
@@ -99,4 +166,4 @@ function route(){if(cleanup){cleanup();cleanup=null}const [page,arg]=location.ha
 document.querySelector('#close-lightbox').onclick=()=>document.querySelector('#lightbox').close();
 document.querySelector('#lightbox').addEventListener('click',ev=>{if(ev.target===ev.currentTarget)ev.currentTarget.close()});
 document.querySelector('.skip').addEventListener('click',ev=>{ev.preventDefault();main.focus();main.scrollIntoView()});
-window.addEventListener('hashchange',route);route();
+window.addEventListener('hashchange',route);window.addEventListener('pageshow',ev=>{if(ev.persisted&&(!location.hash||location.hash==='#home'))route()});route();

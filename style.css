@@ -240,3 +240,41 @@ dialog p { margin-top: 8px; font-size: .85rem; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* 第三版：首頁影像標題加大，館藏照片水平滑動。 */
+.gallery-info h2 { font-size: clamp(1.5rem, 2.05vw, 2.1rem); line-height: 1.28; font-weight: 700; }
+.gallery-media, .gallery-media img { min-height: 225px; }
+.gallery-info { padding-top: 55px; }
+.article-gallery { margin-bottom: 30px; min-width: 0; }
+.article-gallery-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #746754 #242622; overscroll-behavior-x: contain; }
+.article-slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; scroll-snap-stop: always; min-width: 0; }
+.article-slide .article-image { height: clamp(250px, 55vh, 590px); padding: 0; }
+.article-slide .article-image img { width: 100%; height: 100%; max-height: none; object-fit: contain; }
+.photo-caption { padding: 10px 2px 14px; color: var(--muted); font-size: .9rem; line-height: 1.7; overflow-wrap: anywhere; }
+.photo-caption p + p { margin-top: 4px; }
+.photo-credit { font-size: .8rem; color: var(--muted); }
+.photo-navigation { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; }
+#photo-count { font-variant-numeric: tabular-nums; color: var(--accent); white-space: nowrap; font-size: .9rem; }
+.photo-thumbnails { display: flex; gap: 8px; overflow-x: auto; padding: 3px 3px 8px; scrollbar-width: thin; }
+.photo-thumb { flex: 0 0 86px; height: 60px; padding: 3px; background: var(--surface); border: 1px solid var(--line); }
+.photo-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.photo-thumb[aria-current="true"] { border: 2px solid var(--accent); padding: 2px; }
+.editor-photo-list { display: grid; gap: 12px; }
+.editor-photo { display: grid; grid-template-columns: 112px minmax(0,1fr); gap: 14px; background: var(--surface-raised); border: 1px solid var(--line); padding: 13px; }
+.editor-photo-preview { align-self: start; background: var(--paper); }
+.editor-photo-preview img { width: 100%; height: 125px; object-fit: contain; }
+.editor-photo-fields strong { color: var(--accent); font-size: .93rem; }
+.editor-photo-fields label { margin: 7px 0 3px; }
+.editor-photo-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.editor-photo-actions .btn { padding: 5px 9px; font-size: .78rem; margin-top: 3px; }
+@media(max-width: 700px) {
+  .gallery-info h2 { font-size: clamp(1.35rem, 4vw, 1.7rem); }
+  .gallery-media, .gallery-media img { min-height: 205px; }
+  .article-slide .article-image { height: clamp(230px, 48vh, 480px); }
+  .photo-navigation .btn { font-size: .85rem; padding: 9px 12px; }
+}
+@media(max-width: 450px) {
+  .gallery-info h2 { font-size: 1.65rem; }
+  .editor-photo { grid-template-columns: 1fr; }
+  .editor-photo-preview img { max-height: 160px; }
+}
