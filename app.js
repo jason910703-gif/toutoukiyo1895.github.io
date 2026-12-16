@@ -4,7 +4,15 @@ const main=document.querySelector('main');
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const e=esc;
 const href=(kind,id)=>'#'+kind+'/'+encodeURIComponent(id);
-const safeImg=x=>/^(?:assets\/[\w./%-]+|data:image\/(?:png|jpeg|webp|gif);base64,[A-Za-z0-9+/=]+)$/.test(x||'')&&!String(x).includes('..')?x:'';
+const safeImg=x=>{
+ if(typeof x!=='string')return '';
+ if(/^data:image\/(?:png|jpeg|webp|gif);base64,[A-Za-z0-9+/=]+$/.test(x))return x;
+ try{
+  const decoded=decodeURIComponent(x);
+  if(!decoded.startsWith('assets/')||/[\\\u0000-\u001f<>"'?#]/.test(decoded)||decoded.split('/').some(part=>!part||part==='.'||part==='..'))return '';
+  return x;
+ }catch{return ''}
+};
 const safeURL=x=>{try{const u=new URL(x);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
 const source=x=>safeURL(x)?'<a href="'+e(safeURL(x))+'" target="_blank" rel="noopener noreferrer">'+e(x)+'</a>':e(x||'尚未填寫');
 const coverOf=i=>i.coverRecordId?records.find(r=>r.id===i.coverRecordId)?.image||'':i.cover;
@@ -16,9 +24,36 @@ const card=r=>'<a class="record" href="'+href('record',r.id)+'"><div class="reco
 const head=(label,title,desc)=>'<div class="page-title"><div class="eyebrow">'+e(label)+'</div><h1>'+e(title)+'</h1><p>'+e(desc)+'</p></div>';
 const sections=(title,desc,to)=>'<div class="section-head"><div><h2>'+e(title)+'</h2><p>'+e(desc)+'</p></div>'+(to?'<a href="'+to+'">查看全部 →</a>':'')+'</div>';
 let cleanup=null;
+// 首頁直接讀取同一份館藏，不建立第二份圖牆清單。
+function galleryTile(r, index){
+ const img=safeImg(r.image);
+ return '<a class="gallery-tile" href="'+href('record',r.id)+'" aria-label="閱讀館藏：'+e(r.title)+'">'
+ +'<div class="gallery-media"><img src="'+e(img)+'" alt="" '+(index<6?'loading="eager"':'loading="lazy"')+' decoding="async"><span class="gallery-image-error">圖片無法載入</span></div>'
+ +'<div class="gallery-info"><div class="gallery-meta">'+e(r.category)+(r.period?' · '+e(r.period):'')+badge(r)+'</div><h2>'+e(r.title)+'</h2><span class="gallery-arrow" aria-hidden="true">↗</span></div></a>';
+}
 function home(){
- const featured=sorted.find(r=>safeImg(r.image));
- main.innerHTML='<section class="hero"><div class="hero-copy"><div class="eyebrow">臺北 · 1895—1945</div><h1>從歷史中<br>重識島都</h1><p>從一篇文章、一張照片，到一本主題雜誌與一座城市。循著史料，探索日治臺北的日常。</p><a class="btn" href="#museum">走入數位博物館 →</a></div><div class="hero-visual">'+(featured?'<img src="'+e(safeImg(featured.image))+'" alt="'+e(featured.title)+'"><span class="image-note">'+e(featured.imageCredit||'館藏圖像')+'</span>':'<div class="placeholder">島都浮世</div>')+'</div></section><div class="wrap">'+sections('最新館藏','從文字與圖像開始探索。','#museum')+'<div class="collection">'+sorted.slice(0,3).map(card).join('')+'</div><div class="feature-row"><a class="feature mag" href="#magazines"><div class="eyebrow">浮世雜誌</div><h2>以主題閱讀歷史</h2><p>將相關館藏編輯成專題，像翻閱一本昭和時期的歷史雜誌。</p><span class="btn">翻閱雜誌 →</span></a><a class="feature geo" href="#map"><div class="eyebrow">歷史地圖</div><h2>沿著城市尋找記憶</h2><p>從館藏的歷史地點出發，連結臺北的街區、人物與生活。</p><span class="btn">探索地圖 →</span></a></div></div>';
+ main.innerHTML='<section class="gallery-shell"><div class="gallery-heading"><div><p class="eyebrow">TAIHOKU · 1895—1945</p><h1>島都影像誌</h1></div><div class="gallery-heading-right"><p>循著影像，重訪臺北的歷史。</p><a class="gallery-link" href="#museum">瀏覽完整館藏 →</a></div></div>'
+ +'<div class="gallery-toolbar"><label for="home-category">主題</label><select id="home-category"><option value="">全部館藏</option>'+categories.map(c=>'<option value="'+e(c)+'">'+e(c)+'</option>').join('')+'</select><input id="home-query" type="search" aria-label="搜尋首頁館藏" placeholder="搜尋館藏…"><span id="home-count" aria-live="polite"></span></div>'
+ +'<div id="gallery-results"></div><div id="gallery-unpictured"></div></section>';
+ const results=document.querySelector('#gallery-results'), unpictured=document.querySelector('#gallery-unpictured');
+ function update(){
+  const c=document.querySelector('#home-category').value,q=document.querySelector('#home-query').value.trim().toLowerCase();
+  const found=sorted.filter(r=>(!c||r.category===c)&&(!q||[r.title,r.category,r.period,r.summary,r.body,...(r.tags||[])].join(' ').toLowerCase().includes(q)));
+  const illustrated=found.filter(r=>safeImg(r.image)), other=found.filter(r=>!safeImg(r.image));
+  document.querySelector('#home-count').textContent=illustrated.length+' 筆影像館藏 / '+found.length+' 筆館藏';
+  if(illustrated.length){
+   results.innerHTML='<div class="gallery-masonry" style="--gallery-cols:'+Math.min(illustrated.length,4)+'">'+illustrated.map(galleryTile).join('')+'</div>';
+   results.querySelectorAll('.gallery-media img').forEach(img=>{
+    const fail=()=>{img.hidden=true;img.parentElement.classList.add('image-missing')};
+    img.addEventListener('error',fail,{once:true});
+    if(img.complete&&!img.naturalWidth)fail();
+   });
+  }else results.innerHTML='<p class="empty">'+(found.length?'此分類目前沒有封面圖片。':'未找到符合條件的館藏。')+'</p>';
+  unpictured.innerHTML=other.length?'<section class="unpictured"><div class="section-head"><div><h2>其他館藏</h2><p>目前尚無封面圖片，仍可閱讀完整內容。</p></div></div><div class="unpictured-grid">'+other.map(r=>'<a class="unpictured-record" href="'+href('record',r.id)+'"><div><span class="meta">'+e(r.category)+badge(r)+'</span><h3>'+e(r.title)+'</h3></div><span aria-hidden="true">↗</span></a>').join('')+'</div></section>':'';
+ }
+ document.querySelector('#home-category').addEventListener('change',update);
+ document.querySelector('#home-query').addEventListener('input',update);
+ update();
 }
 function museum(){
  main.innerHTML='<div class="wrap">'+head('DIGITAL MUSEUM','數位博物館','文章與照片是每一筆獨立的館藏；從主題、關鍵字或媒介尋找史料。')+'<div class="filterbar"><input id="q" type="search" placeholder="搜尋文章、照片、地名、標籤…" aria-label="搜尋館藏"><select id="category" aria-label="主題"><option value="">所有主題</option>'+categories.map(c=>'<option>'+e(c)+'</option>').join('')+'</select><select id="type" aria-label="館藏類型"><option value="">所有類型</option><option value="article">文章</option><option value="photo">照片</option></select></div><div class="count" aria-live="polite"></div><div class="collection" id="results"></div></div>';
