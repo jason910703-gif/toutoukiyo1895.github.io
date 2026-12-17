@@ -302,3 +302,14 @@ dialog p { margin-top: 8px; font-size: .85rem; }
 .recommendation-grid .gallery-media,.recommendation-grid .gallery-media img { min-height:0; }
 .recommendation-grid .gallery-info { padding:35px 30px 12px 12px; }
 @media(max-width:700px){.recommendation-grid .gallery-info{padding:24px 8px 8px}.recommendation-grid .gallery-arrow{display:none}}
+
+/* V4.2｜首頁分批影像牆：以實際封面寬高預留位置，再淡入圖片。 */
+.gallery-columns .gallery-column { display:flex; flex-direction:column; gap:5px; }
+.gallery-columns .home-tile { margin:0; flex:none; min-width:0; }
+.gallery-columns .home-tile .gallery-media { height:var(--tile-height); min-height:0; background:#252824; }
+.gallery-columns .home-tile .gallery-media img { width:100%; height:100%; min-height:0; max-height:none; object-fit:cover; opacity:0; transition:opacity .42s ease-out,transform .45s ease; }
+.gallery-columns .home-tile.gallery-unknown .gallery-media img { object-fit:contain; }
+.gallery-columns .home-tile .gallery-media img.gallery-image-ready { opacity:1; }
+.gallery-columns .home-tile .gallery-image-error { height:100%; min-height:0; }
+.gallery-columns .home-tile .gallery-media.image-missing img { display:none; }
+@media(prefers-reduced-motion:reduce){.gallery-columns .home-tile .gallery-media img{transition:none;}}

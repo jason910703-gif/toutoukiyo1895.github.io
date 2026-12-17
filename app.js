@@ -47,10 +47,14 @@ const head=(label,title,desc)=>'<div class="page-title"><div class="eyebrow">'+e
 const sections=(title,desc,to)=>'<div class="section-head"><div><h2>'+e(title)+'</h2><p>'+e(desc)+'</p></div>'+(to?'<a href="'+to+'">查看全部 →</a>':'')+'</div>';
 let cleanup=null;
 // 首頁直接讀取同一份館藏，不建立第二份圖牆清單。
-function galleryTile(r, index, recommended=false){
+function galleryTile(r, index, recommended=false,layout=null){
  const img=recordCover(r);
- return '<a class="gallery-tile" href="'+href('record',r.id)+'" aria-label="閱讀館藏：'+e(r.title)+'" data-record-id="'+e(r.id)+'">'
- +'<div class="gallery-media"><img src="'+e(img)+'" alt="" '+(!recommended&&index<6?'loading="eager"':'loading="lazy"')+' decoding="async"><span class="gallery-image-error">圖片無法載入</span></div>'
+ const tileClass=layout?'gallery-tile home-tile'+(layout.known?'':' gallery-unknown'):'gallery-tile';
+ const loading=layout?(layout.eager?'eager':'lazy'):(!recommended&&index<6?'eager':'lazy');
+ const priority=layout?(layout.high?'high':layout.eager?'auto':'low'):'auto';
+ const reserve=layout?' style="--tile-height:'+layout.height+'px"':'';
+ return '<a class="'+tileClass+'"'+reserve+' href="' +href('record',r.id)+'" aria-label="閱讀館藏：'+e(r.title)+'" data-record-id="'+e(r.id)+'">'
+ +'<div class="gallery-media"><img loading="'+loading+'" fetchpriority="'+priority+'" decoding="async" src="'+e(img)+'" alt=""><span class="gallery-image-error">圖片無法載入</span></div>'
  +'<div class="gallery-info"><div class="gallery-meta">'+e(r.category)+(r.period?' · '+e(r.period):'')+badge(r)+'</div><'+(recommended?'h3':'h2')+'>'+e(r.title)+'</'+(recommended?'h3':'h2')+'><span class="gallery-arrow" aria-hidden="true">↗</span></div></a>';
 }
 const HOME_BATCH=HS.BATCH;
@@ -64,43 +68,115 @@ function home(restore){
  +'<div id="gallery-results"></div><div class="gallery-more" id="home-sentinel" role="status" aria-live="polite"></div><div id="gallery-unpictured"></div></section>';
  const results=document.querySelector('#gallery-results'),unpictured=document.querySelector('#gallery-unpictured'),category=document.querySelector('#home-category'),query=document.querySelector('#home-query'),sentinel=document.querySelector('#home-sentinel');
  if(cached){category.value=cached.category||'';query.value=cached.query||''}
- let cols=0,rendered=0,scrollTimer,restoreTimer,remaining=0,lastY=scrollY,restoringPosition=!!cached,fillFrame=0;
- const dimensions={...(cached?.dimensions||{})};
+ let cols=0,rendered=0,scrollTimer,restoreTimer,remaining=0,lastY=scrollY,restoringPosition=!!cached,fillFrame=0,resizeTimer=0,scrollFrame=0,appendFrame=0,disposed=false;
+ let illustratedTotal=0,layoutWidth=0,ledger=[],placements=[],illustratedNow=[];
+ const dimensions={...(storeGet('toutoukiyo:cover-dimensions-v42')||{}),...(cached?.dimensions||{})};
+ // Only actual image dimensions or measured GitHub headers are used; new covers are discovered as needed.
+ const sizeOf=r=>{const src=recordCover(r),d=dimensions[r.id];return d&&d.src===src&&HS.validSize([d.w,d.h])?[d.w,d.h]:HS.COVER_DIMENSIONS[src]};
+ const remember=(r,img)=>{if(img.naturalWidth&&img.naturalHeight)dimensions[r.id]={src:recordCover(r),w:img.naturalWidth,h:img.naturalHeight}};
  const columnCount=()=>HS.columns(innerWidth,mobile);
+ const shortestBottom=()=>{const columns=[...results.querySelectorAll('.gallery-column')].filter(x=>x.childElementCount);return columns.length?Math.min(...columns.map(c=>c.getBoundingClientRect().bottom)):sentinel.getBoundingClientRect().top};
  const snapshot=()=>{
   const tiles=[...results.querySelectorAll('.gallery-tile')];const visible=tiles.filter(t=>t.getBoundingClientRect().bottom>110&&t.getBoundingClientRect().top<innerHeight).sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top)[0];
-  for(const tile of tiles){const img=tile.querySelector('img');if(img?.naturalWidth&&img.naturalHeight)dimensions[tile.dataset.recordId]={src:img.getAttribute('src'),w:img.naturalWidth,h:img.naturalHeight}}
-  return{dimensions:{...dimensions},ids:order.map(r=>r.id),category:category.value,query:query.value,limit,scroll:scrollY,anchor:visible?.dataset.recordId||'',offset:visible?.getBoundingClientRect().top||0};
+  return{dimensions:{...dimensions},ids:order.map(r=>r.id),category:category.value,query:query.value,limit,scroll:scrollY,anchor:visible?.dataset.recordId||'',offset:visible?.getBoundingClientRect().top||0,layout:{version:42,cols,width:layoutWidth,placements:placements.slice()}};
  };
- const save=()=>{homeMemory=snapshot();storePut(HOME_KEY,homeMemory)};
- function update(reset=true){
+ const save=()=>{homeMemory=snapshot();storePut(HOME_KEY,homeMemory);storePut('toutoukiyo:cover-dimensions-v42',dimensions)};
+ // For future images not yet in the metadata table, request only upcoming unknown covers;
+ // at most three requests at a time. A loaded cover never makes an existing tile jump.
+ const pending=new Map(),attempted=new Set();let queue=[];
+ function prefetchUnknown(){
+  queue=illustratedNow.slice(rendered,Math.min(illustratedTotal,rendered+HOME_BATCH)).filter(r=>!sizeOf(r)&&!attempted.has(recordCover(r)));
+  pump();
+ }
+ function pump(){
+  while(!disposed&&pending.size<3&&queue.length){const r=queue.shift(),src=recordCover(r);if(!src||attempted.has(src)||sizeOf(r))continue;
+   attempted.add(src);const img=new Image();pending.set(src,img);img.fetchPriority='low';img.decoding='async';
+   const finish=()=>{if(!disposed)remember(r,img);pending.delete(src);img.onload=img.onerror=null;if(!disposed)pump()};
+   img.onload=finish;img.onerror=finish;img.src=src;
+  }
+ }
+ function bindImage(img,r){
+  let finished=false;
+  const finish=ok=>{if(finished)return;finished=true;if(ok){remember(r,img);requestAnimationFrame(()=>requestAnimationFrame(()=>{if(img.isConnected)img.classList.add('gallery-image-ready')}))}else{img.hidden=true;img.parentElement.classList.add('image-missing')}};
+  img.addEventListener('load',()=>finish(true),{once:true});img.addEventListener('error',()=>finish(false),{once:true});
+  if(img.complete)finish(img.naturalWidth>0);
+ }
+ function appendGroup(group,stored=null){
+  if(!group.length)return;
+  const columns=results.querySelectorAll('.gallery-column');
+  const sizes=group.map(sizeOf);
+  const heights=sizes.map(d=>HS.coverHeight(layoutWidth,d,innerWidth<=700,innerWidth<=450));
+  const valid=stored&&stored.length===group.length&&stored.every((x,i)=>x.id===group[i].id&&Number.isInteger(x.column)&&x.column>=0&&x.column<cols&&Number.isFinite(x.height)&&x.height>=100&&x.height<=900);
+  const plan=valid?stored:HS.balanceBatch(heights,ledger).tiles;
+  const top=results.getBoundingClientRect().top;
+  for(let i=0;i<group.length;i++){
+   const r=group[i],{column,height}=plan[i];
+   // Ask the browser for near-viewport images immediately, leaving distant covers lazy.
+   const tileTop=top+ledger[column],eager=tileTop<innerHeight+HS.preloadDistance(innerHeight),high=rendered===0&&ledger[column]===0&&tileTop<innerHeight;
+   const columnEl=columns[column],known=valid?(plan[i].known??HS.validSize(sizes[i])):HS.validSize(sizes[i]);
+   columnEl.insertAdjacentHTML('beforeend',galleryTile(r,rendered+i,false,{height,eager,high,known}));
+   bindImage(columnEl.lastElementChild.querySelector('img'),r);
+   placements.push({id:r.id,column,height,known});ledger[column]+=height+HS.GAP;
+  }
+  rendered+=group.length;
+ }
+ function update(reset=true,restoreLayout=false){
+  if(disposed)return;if(reset)cancelAnimationFrame(appendFrame);
   const c=category.value,q=query.value.trim().toLowerCase();
   const found=order.filter(r=>(!c||r.category===c)&&(!q||[r.title,r.category,r.period,r.summary,r.body,...(r.tags||[])].join(' ').toLowerCase().includes(q)));
-  const illustrated=found.filter(recordCover),other=found.filter(r=>!recordCover(r)),target=HS.visible(limit,illustrated.length),nextCols=Math.max(1,Math.min(columnCount(),target||1));
-  document.querySelector('#home-count').textContent='顯示 '+target+' / '+illustrated.length+' 筆影像館藏'+(other.length?'・另有 '+other.length+' 筆無封面館藏':'');
+  const illustrated=found.filter(recordCover),other=found.filter(r=>!recordCover(r));
+  illustratedNow=illustrated;illustratedTotal=illustrated.length;
+  const count=columnCount();let target=HS.visible(limit,illustratedTotal);
+  if(illustratedTotal-target>0&&illustratedTotal-target<count)target=illustratedTotal;
+  const nextCols=Math.max(1,Math.min(count,target||1));
+  document.querySelector('#home-count').textContent='顯示 '+target+' / '+illustratedTotal+' 筆影像館藏'+(other.length?'・另有 '+other.length+' 筆無封面館藏':'');
   document.querySelector('#home-one').setAttribute('aria-pressed',String(mobile===1));document.querySelector('#home-two').setAttribute('aria-pressed',String(mobile===2));
-  if(illustrated.length){
-   if(reset||nextCols!==cols||!results.querySelector('.gallery-masonry')){cols=nextCols;rendered=0;results.innerHTML='<div class="gallery-masonry gallery-columns" style="--gallery-cols:'+cols+'">'+Array.from({length:cols},()=>'<div class="gallery-column"></div>').join('')+'</div>'}
-   const columns=results.querySelectorAll('.gallery-column');
-   for(let i=rendered;i<target;i++){columns[i%cols].insertAdjacentHTML('beforeend',galleryTile(illustrated[i],i));const img=columns[i%cols].lastElementChild.querySelector('img');const dim=dimensions[illustrated[i].id];if(dim&&dim.src===img.getAttribute('src')&&Number.isInteger(dim.w)&&Number.isInteger(dim.h)&&dim.w>0&&dim.h>0){img.width=dim.w;img.height=dim.h}const fail=()=>{img.hidden=true;img.parentElement.classList.add('image-missing')};img.addEventListener('error',fail,{once:true});if(img.complete&&!img.naturalWidth)fail()}
-   rendered=target;
-  }else{results.innerHTML='<p class="empty">'+(found.length?'此分類目前沒有封面圖片。':'未找到符合條件的館藏。')+'</p>';rendered=0;cols=0}
-  remaining=Math.max(0,illustrated.length-target);sentinel.textContent=remaining?'向下探索更多館藏（剩餘 '+remaining+' 筆）':illustrated.length?'已瀏覽全部 '+illustrated.length+' 筆影像館藏':'';
+  if(illustratedTotal){
+   if(reset||nextCols!==cols||!results.querySelector('.gallery-masonry')){
+    cols=nextCols;rendered=0;ledger=Array(cols).fill(0);placements=[];
+    results.innerHTML='<div class="gallery-masonry gallery-columns" style="--gallery-cols:'+cols+'">'+Array.from({length:cols},()=>'<div class="gallery-column"></div>').join('')+'</div>';
+    layoutWidth=results.querySelector('.gallery-column').getBoundingClientRect().width;
+   }
+   const old=restoreLayout?cached?.layout:null;
+   const useOld=old?.version===42&&old.cols===cols&&Math.abs(old.width-layoutWidth)<=1&&Array.isArray(old.placements);
+   // Replaying each batch reproduces a stable layout on return; only newly appended tiles move.
+   while(rendered<target){const end=Math.min(target,HS.nextLimit(rendered,illustratedTotal,cols));appendGroup(illustrated.slice(rendered,end),useOld?old.placements.slice(rendered,end):null)}
+  }else{results.innerHTML='<p class="empty">'+(found.length?'此分類目前沒有封面圖片。':'未找到符合條件的館藏。')+'</p>';rendered=0;cols=0;ledger=[];placements=[]}
+  limit=Math.max(HOME_BATCH,target);
+  remaining=Math.max(0,illustratedTotal-target);sentinel.textContent=remaining?'向下探索更多館藏（剩餘 '+remaining+' 筆）':illustratedTotal?'已瀏覽全部 '+illustratedTotal+' 筆影像館藏':'';
   unpictured.innerHTML=other.length?'<section class="unpictured"><div class="section-head"><div><h2>其他館藏</h2></div></div><div class="unpictured-grid">'+other.map(r=>'<a class="unpictured-record" href="'+href('record',r.id)+'"><div><span class="meta">'+e(r.category)+badge(r)+'</span><h3>'+e(r.title)+'</h3></div><span aria-hidden="true">↗</span></a>').join('')+'</div></section>':'';
+  prefetchUnknown();
  }
- function fillIfNeeded(){cancelAnimationFrame(fillFrame);fillFrame=requestAnimationFrame(()=>{if(HS.shouldFill({scrollHeight:document.documentElement.scrollHeight,viewportHeight:innerHeight,remaining,restoring:restoringPosition})){loadMore();fillIfNeeded()}})}
- function loadMore(){if(!remaining)return;limit+=HOME_BATCH;update(false);save()}
+ function fillIfNeeded(){cancelAnimationFrame(fillFrame);fillFrame=requestAnimationFrame(()=>{if(!disposed&&HS.shouldFill({scrollHeight:document.documentElement.scrollHeight,viewportHeight:innerHeight,remaining,restoring:restoringPosition})){loadMore();fillIfNeeded()}})}
+ function loadMore(early=false){if(disposed||!remaining)return;limit=HS.nextLimit(rendered,illustratedTotal,cols);update(false);save();
+  if(early&&remaining){cancelAnimationFrame(appendFrame);appendFrame=requestAnimationFrame(()=>{if(!disposed&&!restoringPosition&&remaining&&shortestBottom()<=innerHeight+HS.preloadDistance(innerHeight))loadMore(true)})}
+ }
  function filter(){limit=HOME_BATCH;update();save();fillIfNeeded()}
  category.addEventListener('change',filter);query.addEventListener('input',filter);
  document.querySelector('#home-shuffle').onclick=()=>{order=homeOrder(order);limit=HOME_BATCH;update();save();fillIfNeeded()};
  function changeColumns(n){mobile=n;storePut(COL_KEY,n,true);update();save();fillIfNeeded()}
  document.querySelector('#home-one').onclick=()=>changeColumns(1);document.querySelector('#home-two').onclick=()=>changeColumns(2);
- function resize(){const target=Math.max(1,Math.min(columnCount(),rendered||1));if(target!==cols){update();save()}fillIfNeeded()}
- function onScroll(){const y=scrollY;if(HS.shouldLoad({previousY:lastY,scrollY:y,sentinelTop:sentinel.getBoundingClientRect().top,viewportHeight:innerHeight,remaining,restoring:restoringPosition}))loadMore();lastY=y;clearTimeout(scrollTimer);if(!restoringPosition)scrollTimer=setTimeout(save,120)}
+ function resize(){
+  clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{
+   if(disposed)return;
+   const target=Math.max(1,Math.min(columnCount(),rendered||1)),width=(results.getBoundingClientRect().width-HS.GAP*(target-1))/target;
+   if(rendered&&(target!==cols||Math.abs(width-layoutWidth)>1)){
+    const pos=snapshot();update();if(pos.anchor&&!restoringPosition){const anchor=[...results.querySelectorAll('.gallery-tile')].find(t=>t.dataset.recordId===pos.anchor);if(anchor){window.scrollTo({top:Math.max(0,scrollY+anchor.getBoundingClientRect().top-pos.offset),behavior:'instant'});lastY=scrollY}}save();
+   }
+   fillIfNeeded();
+  },100);
+ }
+ function onScroll(){
+  if(scrollFrame)return;
+  scrollFrame=requestAnimationFrame(()=>{scrollFrame=0;if(disposed)return;const y=scrollY;
+   if(HS.shouldLoad({previousY:lastY,scrollY:y,sentinelTop:shortestBottom(),viewportHeight:innerHeight,remaining,restoring:restoringPosition,distance:HS.preloadDistance(innerHeight)}))loadMore(true);
+   lastY=y;clearTimeout(scrollTimer);if(!restoringPosition)scrollTimer=setTimeout(save,120)
+  });
+ }
  function onReturn(ev){if(ev.persisted&&homeMemory){restoringPosition=true;const pos=homeMemory,anchor=[...results.querySelectorAll('.gallery-tile')].find(t=>t.dataset.recordId===pos.anchor);requestAnimationFrame(()=>window.scrollTo({top:anchor?Math.max(0,scrollY+anchor.getBoundingClientRect().top-pos.offset):pos.scroll||0,behavior:'instant'}));setTimeout(()=>{restoringPosition=false;lastY=scrollY},150)}}
  function onClick(ev){if(ev.target.closest('.gallery-tile,.unpictured-record')){save();storePut(RETURN_KEY,true)}}
  main.addEventListener('click',onClick);window.addEventListener('resize',resize);window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('pagehide',save);window.addEventListener('pageshow',onReturn);
- update();fillIfNeeded();
+ update(true,!!cached);fillIfNeeded();
  let stopRestore=()=>{};
  if(cached){let active=true,frame=0;
   const applyPosition=()=>{if(!active)return;cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{if(!active)return;const anchor=[...results.querySelectorAll('.gallery-tile')].find(t=>t.dataset.recordId===cached.anchor);window.scrollTo({top:anchor?Math.max(0,scrollY+anchor.getBoundingClientRect().top-cached.offset):cached.scroll||0,behavior:'instant'})})};
@@ -109,7 +185,7 @@ function home(restore){
   applyPosition();restoreTimer=setTimeout(()=>{applyPosition();restoreTimer=setTimeout(()=>{stopRestore();fillIfNeeded()},50)},1600);
  }
 
- cleanup=()=>{if(!restoringPosition)save();stopRestore();cancelAnimationFrame(fillFrame);clearTimeout(scrollTimer);clearTimeout(restoreTimer);window.removeEventListener('resize',resize);window.removeEventListener('scroll',onScroll);window.removeEventListener('pagehide',save);window.removeEventListener('pageshow',onReturn);main.removeEventListener('click',onClick)};
+ cleanup=()=>{if(!restoringPosition)save();disposed=true;queue=[];for(const img of pending.values()){img.onload=img.onerror=null;img.removeAttribute("src")}pending.clear();stopRestore();cancelAnimationFrame(fillFrame);cancelAnimationFrame(scrollFrame);cancelAnimationFrame(appendFrame);clearTimeout(resizeTimer);clearTimeout(scrollTimer);clearTimeout(restoreTimer);window.removeEventListener('resize',resize);window.removeEventListener('scroll',onScroll);window.removeEventListener('pagehide',save);window.removeEventListener('pageshow',onReturn);main.removeEventListener('click',onClick)};
 }
 function museum(){
  main.innerHTML='<div class="wrap">'+head('DIGITAL MUSEUM','數位博物館','文章與照片是每一筆獨立的館藏；從主題、關鍵字或媒介尋找史料。')+'<div class="filterbar"><input id="q" type="search" placeholder="搜尋文章、照片、地名、標籤…" aria-label="搜尋館藏"><select id="category" aria-label="主題"><option value="">所有主題</option>'+categories.map(c=>'<option>'+e(c)+'</option>').join('')+'</select><select id="type" aria-label="館藏類型"><option value="">所有類型</option><option value="article">文章</option><option value="photo">照片</option></select></div><div class="count" aria-live="polite"></div><div class="collection" id="results"></div></div>';
