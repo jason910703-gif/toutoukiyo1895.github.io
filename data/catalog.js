@@ -367,7 +367,7 @@ window.CATALOG = {
       "id": "record-mxqhe9qf",
       "title": "垂籠買賣",
       "type": "article",
-      "category": "庶民職業",
+      "category": "日常生活",
       "period": "",
       "year": null,
       "date": "2026-12-17",
@@ -1939,6 +1939,81 @@ window.CATALOG = {
           "src": "assets/upload-0faca908-bc7d-47ba-ac29-f3224bfd9647.webp",
           "credit": "《台灣日日新報》",
           "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxskoxwr",
+      "title": "鍛冶屋",
+      "type": "article",
+      "category": "庶民生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "漫步在島都郊區，總能聽到鍛冶屋「噹啷——噹啷——」的打鐵聲。1907年台北有4間內地人、43間本島人開設的鍛冶屋。\n鍛冶屋的工人一邊單手拿著「鞴」夾著燒得通紅的鐵塊，一邊侃侃而談。這些工人需要花上至少三年時間才能真正學會揮打「向槌」。接下來是學會判別金屬加熱的火侯。從火侯的拿捏到使用小槌敲打，可不是隨隨便便就能掌握的。\n\n一陣子後，一根燒得通紅的鐵棒從水中被夾了出來，放在鐵砧上。向槌猛力的揮下，將鐵棒拉長延展。火花向四面八方飛濺。工人和學徒滿臉被汗水和灰塵熏得漆黑。\n\n你問他們生意如何? 鍛冶屋會回說：\n「有時候客人來拜託打鐵，結果價格都是客人自己隨便亂喊的，一天平均大概四、五圓……哈哈哈！真要能賺更多就好了。」",
+      "image": "assets/upload-4d26ebd4-e083-40ab-8326-a4a58647add0.webp",
+      "imageCredit": "《台日畫報》",
+      "images": [
+        {
+          "src": "assets/upload-4d26ebd4-e083-40ab-8326-a4a58647add0.webp",
+          "credit": "《台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-f51e17cc-ffd4-49b5-a297-672727a0ca93.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-b486ddb7-a678-4069-ae70-1ee2f8589fc8.webp",
+          "credit": "《台日畫報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxsksqgz",
+      "title": "閱讀",
+      "type": "photo",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "",
+      "image": "assets/upload-8b5fb1db-4ce5-4989-bbc3-6c9ceb88a87d.webp",
+      "imageCredit": "《台灣紹介最新寫真集》，1931",
+      "images": [
+        {
+          "src": "assets/upload-8b5fb1db-4ce5-4989-bbc3-6c9ceb88a87d.webp",
+          "credit": "《台灣紹介最新寫真集》，1931",
+          "caption": "台北市本町太陽號書店內部照"
+        },
+        {
+          "src": "assets/upload-ed6e0ce6-c6f6-45da-9e9b-955ff0ca32f4.webp",
+          "credit": "《台灣紹介最新寫真集》，1931",
+          "caption": "台北市本町太陽號書店內部照"
+        },
+        {
+          "src": "assets/upload-3d3e7d6c-6113-4da5-9e9a-80c6b61b988b.webp",
+          "credit": "待確認",
+          "caption": "臺北高等學校學生在書店門口翻閱雜誌"
+        },
+        {
+          "src": "assets/upload-1ce9b186-cc4f-4d90-b008-d09c02339d34.webp",
+          "credit": "《台日畫報》",
+          "caption": "大小朋友在書店搶著翻閱新年最新一期的雜誌"
         }
       ],
       "source": "",
