@@ -2026,7 +2026,7 @@ window.CATALOG = {
       "id": "record-mxt1xquf",
       "title": "映畫案內孃",
       "type": "article",
-      "category": "庶民職業",
+      "category": "摩登女郎",
       "period": "",
       "year": null,
       "date": "2026-12-18",
@@ -2417,6 +2417,116 @@ window.CATALOG = {
         },
         {
           "src": "assets/upload-87517088-1fe5-49f4-b84a-4633a6239f3b.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxt30cjq",
+      "title": "吸食鴉片 之二",
+      "type": "photo",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "延伸閱讀：\n栗原純，徐國章譯，《日本帝國主義與鴉片──臺灣總督府的鴉片政策》，台北：國立台灣大學出版中心，2017。\n許宏彬，〈在記憶的邊緣遇見阿片吸食者〉，收入於陳姃湲編，《看不見的殖民邊緣：日治台灣邊緣史讀本》，台北：玉山社，2012。\n許宏彬，〈帳裏芙蓉小洞天?初探台灣阿片使用者的吸食活動與空間〉，收入於陳姃湲編，《日本殖民統治下的底層社會：台灣與朝鮮》，台北：中央研究院台灣史研究所，2018。",
+      "image": "assets/upload-798f4626-48c7-4ef9-99fe-12c85404567d.webp",
+      "imageCredit": "《日本地理大系》",
+      "images": [
+        {
+          "src": "assets/upload-798f4626-48c7-4ef9-99fe-12c85404567d.webp",
+          "credit": "《日本地理大系》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-a738e70d-89ff-4e5e-8b43-1d06c76a0dbe.webp",
+          "credit": "《臺灣寫真帖》，1908",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-2eb21d35-6228-4bb6-b61f-e30f89450365.webp",
+          "credit": "《台日畫報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxt32t98",
+      "title": "吸食鴉片 之一",
+      "type": "photo",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "延伸閱讀：\n栗原純，徐國章譯，《日本帝國主義與鴉片──臺灣總督府的鴉片政策》，台北：國立台灣大學出版中心，2017。\n許宏彬，〈在記憶的邊緣遇見阿片吸食者〉，收入於陳姃湲編，《看不見的殖民邊緣：日治台灣邊緣史讀本》，台北：玉山社，2012。\n許宏彬，〈帳裏芙蓉小洞天?初探台灣阿片使用者的吸食活動與空間〉，收入於陳姃湲編，《日本殖民統治下的底層社會：台灣與朝鮮》，台北：中央研究院台灣史研究所，2018。",
+      "image": "assets/upload-a69feff0-73dd-450c-93e6-36665fc75be3.webp",
+      "imageCredit": "《台灣土產寫真帖》",
+      "images": [
+        {
+          "src": "assets/upload-a69feff0-73dd-450c-93e6-36665fc75be3.webp",
+          "credit": "《台灣土產寫真帖》",
+          "caption": "本島人吸食鴉片"
+        },
+        {
+          "src": "assets/upload-35e5f6c8-bd16-4019-a71e-df6b43fe5bdb.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "本島人正在鑑定鴉片煙味照"
+        },
+        {
+          "src": "assets/upload-a612223e-debf-4d3d-8826-1c2a937a3931.webp",
+          "credit": "《台日畫報》",
+          "caption": "吸食鴉片之器具"
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxt358a3",
+      "title": "經濟相談所",
+      "type": "article",
+      "category": "島都戰事",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "為了消除戰時經濟生活中民眾的不安，透過對不同案件的答覆以及釐清各項經濟法令等方式，由臺北州經濟警察課與臺北商工會議所費盡心思計畫的「經濟相談所」(圖1-3)，1940年7月1日在臺北市榮町菊元百貨三樓開張了，以作為民間經濟指南所。\n\n開設第一天便極為興隆，上門求助的第一個案件是來自建成町的某間布襪店，詢問：「依照委託人要求所製造的橡膠底布襪，其販售價格應該如何訂定？」該相談所除星期日與國定假日外，隨時受理諮詢，辦公時間為上午9點至下午4點。諮詢委員則分別由總督府、州廳、市役所、南北兩署等相關官廳及商議所派員輪流出席。\n\n從受理件數來看，其中物價調整62件、物資配給29件、勞務統制3件、貿易統制5件、經濟警察6件，雜務21件，總計在21天內辦理了126件。\n\n隔年5月大稻埕也將在永樂町的興亞會館開設經濟相談所(圖4)，開幕當天，民眾劈頭便提出相當深入且詳細的質詢，舉凡物價問題、物資問題乃至經濟警察相關法規，現場諮詢絡繹不絕。",
+      "image": "assets/upload-ebccb28f-de78-4913-90fe-683bb57b45e2.webp",
+      "imageCredit": "《大阪朝日新聞 台灣版》",
+      "images": [
+        {
+          "src": "assets/upload-ebccb28f-de78-4913-90fe-683bb57b45e2.webp",
+          "credit": "《大阪朝日新聞 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-7b39f578-742a-4307-a90e-49bca5961872.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-a496b2fb-6813-4f6f-9e96-03b5e5fbcf9b.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-d2a7b9ee-5154-41de-b336-38123385ee16.webp",
           "credit": "《台灣日日新報》",
           "caption": ""
         }
