@@ -1326,6 +1326,431 @@ window.CATALOG = {
       "tags": [],
       "location": null,
       "demo": false
+    },
+    {
+      "id": "record-mxr4kr5i",
+      "title": "危險家屋",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-17",
+      "summary": "",
+      "body": "島都看似繁華，但其熱鬧地段卻仍有二十多間危險家屋平然並排營業，這些房屋有的磚頭的水泥都已經剝落，甚至明顯左右傾斜，簷下既無樑柱支撐也無頂棒頂住，讓人怵目驚心。\n\n原本規定這房屋都必須在去年底前必須全部搬遷，但這些業者並未搬離，而是由全體家屬連署申請將期限延至今年底。當時記者訪問居住在這些危險家屋的住民業者，得到這樣的回應：\n\n搬遷需要相當大的一筆費用，且在其他地方找不到合適作為商家的地點，目前的房租也僅需13、4圓，若搬去其他地方，二樓屋頂雖然不至於墜毀。\n\n這些危險家屋在在島都如本町、下奎府町、新起町、八甲町一帶，都還能零星見到這類房屋。當人們經過這些屋子門前時，都因為覺得險象環生而不得不繞道而行。這不僅損害了城市美觀，萬一哪天屋子徹底崩塌，造成人員傷亡該如何是好？",
+      "image": "assets/upload-4ae73e13-689d-4ba5-a8ba-32cbfe874162.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-4ae73e13-689d-4ba5-a8ba-32cbfe874162.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "新起町三丁目萬華通り的右側商店街"
+        },
+        {
+          "src": "assets/upload-ff53a5a9-5d87-4f33-a455-1d69bfcfc9c7.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "本町三丁目某街屋"
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxr4mntu",
+      "title": "稻荷神社",
+      "type": "article",
+      "category": "島都建築",
+      "period": "",
+      "year": null,
+      "date": "2026-12-17",
+      "summary": "",
+      "body": "在今日臺北西門紅樓旁，曾有一座香火鼎盛的「臺北稻荷神社」。是1910年島都商人木下新三郎、笠松好造等人為了要祈求商業繁盛，發起募款，從日本東京穴守稻荷神社分靈來興建神社，\n\n稻荷神原為日本掌管農耕、五穀的神祇，但逐漸發展為庇佑商業繁盛、開運招福的神明，深受日本庶民崇信。\n\n臺北稻荷神社於1911年6月25日正式舉行鎮座式， 1937年10月20日升格為「鄉社」，成為日治時期臺灣唯一由民間主導創建而取得鄉社社格的神社。不同於殖民政府基於政治及教化目的所興建的神社，臺北稻荷神社源自民間的信仰需求，亦與官方維持密切往來。\n\n每逢例祭、初午祭及節分等重要祭典，神社內外熱鬧非凡，除了宗教祭儀，更有花道展覽、能樂謠曲、藝妓舞蹈及相撲比賽等活動，兼具信仰、娛樂與社交功能。\n\n參考資料：\n林承緯，〈臺北稻荷神社之創建、發展及其祭典活動〉，《臺灣學研究》第15期，2013年6月，頁35–66。",
+      "image": "assets/upload-7674ca04-f84e-4e2a-b8a2-6ff46f0b6c5a.webp",
+      "imageCredit": "《臺北寫真帖》，1911",
+      "images": [
+        {
+          "src": "assets/upload-7674ca04-f84e-4e2a-b8a2-6ff46f0b6c5a.webp",
+          "credit": "《臺北寫真帖》，1911",
+          "caption": "臺北稻荷神社正面"
+        },
+        {
+          "src": "assets/upload-d0c56c6c-7f12-4e41-87c6-b450aeea205c.webp",
+          "credit": "《臺灣紹介最新寫真集》",
+          "caption": "拜殿前鳥居與社務所"
+        },
+        {
+          "src": "assets/upload-b7931a30-168c-4eab-bff7-63c8b01aec75.webp",
+          "credit": "《臺北寫真帖》，1911",
+          "caption": "臺北稻荷神社改建後的社務所及樓上大廳"
+        },
+        {
+          "src": "assets/upload-55154e34-f573-48bc-9be5-2109dc6ee71e.webp",
+          "credit": "《臺北寫真帖》，1911",
+          "caption": "臺北稻荷神社改建後的社務所及樓上大廳"
+        },
+        {
+          "src": "assets/upload-73e65d59-8043-486f-a792-eecb63e01b0f.webp",
+          "credit": "李火增所拍攝之照片",
+          "caption": "神社與西門市場全景照"
+        },
+        {
+          "src": "assets/upload-dfe7e097-d4ed-4091-b07b-469fe03ef825.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": "島都居民參拜稻荷神社"
+        },
+        {
+          "src": "assets/upload-613bbdb4-ac0b-4279-bc7b-994666fffd3d.webp",
+          "credit": "《臺灣總督府檔案．總督府公文類纂》，國史館臺灣文獻館，典藏號：00001797008。",
+          "caption": "臺北稻荷神社拜殿設計圖"
+        },
+        {
+          "src": "assets/upload-7ae5b734-c409-474b-b3e6-60892cb0d843.webp",
+          "credit": "《臺灣總督府檔案．總督府公文類纂》，國史館臺灣文獻館，典藏號：00001797008。",
+          "caption": "臺北稻荷神社拜殿設計圖"
+        },
+        {
+          "src": "assets/upload-c7c666c6-433a-4da9-9b18-0d1085c383dd.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "稻荷神社前狐狸神使雕像"
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxr4tdke",
+      "title": "門松",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-17",
+      "summary": "",
+      "body": "每逢日本新年，家家戶戶常在門前擺設以松枝、竹子等植物製成的「門松」（かどまつ），象徵迎接年神，祈求新的一年平安吉祥。1895年日本領臺後，這項傳統習俗也隨著日本移民及新曆新年的引入，逐漸出現在臺灣的街頭。\n\n日治時期殖民政府為推廣新曆新年，透過保甲制度及同風會等地方組織，鼓勵臺灣人採行日本式的新年習俗。1919年底艋舺、大稻埕的同風會便決議於翌年改過新曆年，提倡各戶懸掛日本國旗、設置門松與注連飾、參拜神社等活動。\n\n然而，臺灣人並非全然接受這些習俗。1920年代《臺灣民報》曾批評強制設置門松不僅增加民眾的經濟負擔，也忽視臺灣原有的文化習俗。當時臺北街頭甚至出現新曆年擺設門松、懸掛日本國旗，舊曆年則張貼春聯、祭祖祀神的「兩度迎年」景象。\n\n參考資料：\n顏杏如，〈二つの正月：植民地台湾における時間の重層と交錯（1895-1930年）〉，《日本台湾学会報》第9號，2007。 \n林玉茹，〈過新年：從傳統到現代臺灣節慶生活的交錯與嫁接（1890-1945）〉，",
+      "image": "assets/upload-9d3039e8-eb8d-4510-9a8a-9fb4742d1341.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-9d3039e8-eb8d-4510-9a8a-9fb4742d1341.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "島都居民佈置門松情景照"
+        },
+        {
+          "src": "assets/upload-9d5eafa5-6794-441f-afee-6a1b7538dd6a.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "島都居民佈置門松情景照(圖2是在台灣日日新報社前)"
+        },
+        {
+          "src": "assets/upload-9ec9831d-4af0-48ed-b8f6-652f6f68887f.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "島都居民佈置門松情景照"
+        },
+        {
+          "src": "assets/upload-ec7f6a59-e59e-489f-a4c5-eb78a17bfa49.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "成為贓物的門松，1926年島都的「門松」在年後頻頻遭竊，經北署搜查，共有四十餘人被捕"
+        },
+        {
+          "src": "assets/upload-5361d0a1-3dbd-4e00-ab31-21842736c459.webp",
+          "credit": "《台日畫報》",
+          "caption": "門松與身穿和服的婦人"
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxsj4toz",
+      "title": "鯉幟",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "鯉幟（鯉魚旗）是日本為了慶祝每年5月5日的「兒童節」而懸掛的傳統風幡裝飾。隨著日本統治與在台日人社群的建立，懸掛鯉魚旗慶祝的習俗也傳入臺灣。\n而作為在台內地人最多的島都，每到兒童節，家戶屋頂上便能夠看到真鯉、緋鯉（黑鯉與紅鯉）的鯉魚旗在天空飄洋。\n而在日治時期，我猜想也到現今，台北或是全台出現過最大的鯉魚旗，應該就是1937年4月30日在新公園亮相長達九間（約16米）、胴圍四間（約7米）、口徑三尺（約90公分）、巨大的全布製大鯉魚旗(圖2)了。\n當時甚至有個相當富有童趣的漫畫在報紙上(圖5)：\n天空中的鯉魚旗鼓滿了風，飄呀飄地。兩個天真無邪的孩子陷入了遐想。\n「你瞧，鑽進那裡面就能到天上去了喔。」\n「怎麼做？」\n「拿著氣球進去就可以啦。」\n「那你就試試看啊。」",
+      "image": "assets/upload-495b46f8-3243-4403-956a-69bdd8de911e.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-495b46f8-3243-4403-956a-69bdd8de911e.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-151220da-e371-4099-a6b6-2f60d62f98b6.webp",
+          "credit": "《台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-e6bd08fc-9aeb-4b05-8614-181fc057d31c.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-194ba940-e8cb-45d2-ade7-87fd9b316cab.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-6a441a1d-b9b7-4e13-9245-9811508d0c95.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxsj94jh",
+      "title": "旅館",
+      "type": "article",
+      "category": "島都建築",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "1895年日本領臺後，隨著日本移民、政商人士的往來，以及鐵道與航運交通的發展，近代旅館業逐漸興起。不同於清代設備較為簡陋的客棧，日式旅館強調清潔、舒適與親切的待客服務。1939年，臺北市共有78間旅館，其中56間由日本人經營。當時的旅館不僅是供旅客飲食、住宿的場所，也是政商人士交際、藝文展覽、商品販售及貨物運送的據點。",
+      "image": "assets/upload-c4945fab-439a-4f89-906a-3bd893a02c53.webp",
+      "imageCredit": "《台北寫真帖》，1911",
+      "images": [
+        {
+          "src": "assets/upload-c4945fab-439a-4f89-906a-3bd893a02c53.webp",
+          "credit": "《台北寫真帖》，1911",
+          "caption": "日之丸旅館，府前街二丁目"
+        },
+        {
+          "src": "assets/upload-2c6dba77-d4ca-44c5-a05b-017e4e07ebd6.webp",
+          "credit": "《臺北市區改築記念》，1915",
+          "caption": "吾妻旅館，表町2丁目13、17番地"
+        },
+        {
+          "src": "assets/upload-5c0c1662-2e7f-4b02-a4df-fb63f4e67ab8.webp",
+          "credit": "《台北寫真帖》，1911",
+          "caption": "鯤溟會館，大稻埕鴨寮街(本島人經營)"
+        },
+        {
+          "src": "assets/upload-65edb6bc-ae10-4227-84f7-fdf17bc2ba2c.webp",
+          "credit": "《台北寫真帖》，1911",
+          "caption": "集英旅館，北門口街(本島人經營)"
+        },
+        {
+          "src": "assets/upload-af867832-9ba9-47d4-b589-d7d84c3e9b13.webp",
+          "credit": "《台北寫真帖》，1911",
+          "caption": "金山館，北門外街二丁目(本島人經營)"
+        },
+        {
+          "src": "assets/upload-e4f6f346-1df2-4f81-bde1-eaf2f07429e9.webp",
+          "credit": "《臺灣紹介最新寫真集》",
+          "caption": "朝陽號，府前街二丁目"
+        },
+        {
+          "src": "assets/upload-d9d27eae-d721-4859-9c13-d8688dcc8951.webp",
+          "credit": "《島都評判記》",
+          "caption": "山城旅館，新起町"
+        },
+        {
+          "src": "assets/upload-2666159d-86ac-478e-b4cb-c166d0582a88.webp",
+          "credit": "《臺湾日日寫真画報》",
+          "caption": "太陽館，本町一丁目"
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxsjcu35",
+      "title": "送行彩帶",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "今天要介紹的是雖然不是在台北的場景，但對於當時的台北市民應該都不陌生，就是基隆港的送行彩帶。\n\n例如黃旺成在1933年的日記中寫道：「船於早上十時開航，還與親友們牽了紙條，紙圈牽送數里，至紙團斷方止」\n\n牽了紙條，指的是圖1、2中，碼頭的人群與輪船上遠行者別離時，在船上啟航前，以七彩的紙帶彼此保持聯繫，直到輪船遠離、紙帶斷裂。從今日來看，這是多麼有儀式感的送行啊。\n\n想像一下懷著喜悅心情踏上旅途的人們，以及胸懷離愁的人們，一同乘船出發，送、離兩端人不捨的思緒，只得將無盡的依依不捨依託漫天斑斕的彩帶，構成島都港口風景的一幕。\n\n據稱此一儀式，是自1915年美國舊金山舉行巴拿馬太平洋萬國博覽會日本企業原先為包裝商品而參展的紙帶銷售不佳，經營近江屋商店的日本移民森野庄吉將紙帶買下，轉而宣傳為送行者與離別者之間「最後的握手」，結果廣受歡迎。\n\n其後，這種以紙帶象徵依依不捨的送行方式逐漸流傳。\n在現今，大家又有哪些「小儀式」來表達對親朋好友的不捨呢?\n\n參考資料：\n杉浦昭典，《海の慣習と伝説》（舵社，1983）",
+      "image": "assets/upload-1abb09a7-54af-4e15-810a-31650f855058.webp",
+      "imageCredit": "《日本地理大系．臺灣篇》",
+      "images": [
+        {
+          "src": "assets/upload-1abb09a7-54af-4e15-810a-31650f855058.webp",
+          "credit": "《日本地理大系．臺灣篇》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-bd1390d8-14c6-42b6-a834-45978b488bba.webp",
+          "credit": "《臺灣紹介最新寫真集》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-9ea79dd3-f41d-47f0-813a-fd75352f9824.webp",
+          "credit": "《臺灣紹介最新寫真集》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-b9c79c23-2fb3-4c57-81ad-083560bdf932.webp",
+          "credit": "日治時期明信片",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxsji0uv",
+      "title": "酒樓",
+      "type": "article",
+      "category": "島都盛り場",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "早在清末，臺北便已出現供人宴飲的酒樓。進入日治時期後，隨著商業活動與城市生活日益繁盛，酒樓逐漸成為上層社會重要的交際場所。當時艋舺以平樂遊(圖2))聞名，大稻埕則有創設於1884年的東薈芳(圖3)。1910年兩者分別是艋舺與大稻埕最具代表性的宴會場所。\n\n到了1910年代，大稻埕的酒樓業進一步發展。1914年林聚光開設春風得意樓(圖4)，日後由蔣渭水入股經營，成為臺灣文化運動人士交流的重要據點。另一方面，原為東薈芳經營者之一的吳江山，因經營糾紛退出，於1921年開設豪華的江山樓(圖1)。\n\n這座四層樓高的酒樓，不僅提供精緻的臺灣料理，也經常舉辦商業宴會、文人雅集與政治社交活動。1923年日本皇太子裕仁訪臺時，江山樓更參與御宴的料理籌辦，使臺灣料理登上殖民統治者的重要宴席。\n\n1927年老字號東薈芳歷經經營波折後改名為蓬萊閣(圖5)，與江山樓成為大稻埕最具代表性的高級酒樓。此時的酒樓已不只是吃飯喝酒的地方，1928年臺灣工友聯盟便在蓬萊閣舉行成立大會，反映了酒樓作為政治與社會活動空間的重要性。\n\n這些酒樓的魅力，除了菜餚，也來自宴席間的娛樂文化。當時常有藝旦應邀到場演唱，為賓客助興，形成獨特的酒樓文化，日後我會再更進一步介紹。",
+      "image": "assets/upload-5c295309-71b0-49da-83e4-f068915ab164.webp",
+      "imageCredit": "日治時期明信片",
+      "images": [
+        {
+          "src": "assets/upload-5c295309-71b0-49da-83e4-f068915ab164.webp",
+          "credit": "日治時期明信片",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-ea02836a-6691-4d11-95ba-2217ba2511cf.webp",
+          "credit": "《立石鐵臣臺灣畫冊》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-d6739894-dcc6-4340-8e04-f61949266af3.webp",
+          "credit": "《FORMOSA TO-DAY》，1917",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-a1d7f469-6d35-45f8-8e97-fecc2cb5c720.webp",
+          "credit": "不明",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-79de01fb-2983-4b67-8a2d-821d102b48b9.webp",
+          "credit": "《島都評判記》，1930",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-fa02bee0-a40a-4f55-89a6-6a7bacb0be2b.webp",
+          "credit": "待確認",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxsjod2f",
+      "title": "選舉開票",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "大家想必已經投完票，緊張地等待開票結果吧，電視上選票將一張張被唱出，各家媒體也會持續更新開票結果。\n\n然而，早在91年前，臺北市民便曾經歷一場令人緊張的開票時刻。\n\n1935年11月22日，日治時期臺灣首次舉行地方議員選舉，臺北市共有31位候選人競逐18席民選市會議員。全市近1萬9千名合格選民中，近九成參與投票。不同於今日投票結束後立即開票，當年的選票直到隔日（11月23日）上午8點，才集中在樺山小學校進行開票。(圖2)\n\n沒有電視轉播，更沒有網路即時更新，當時臺北市民又是如何掌握選情？\n\n根據當時的《臺灣日日新報》記載，臺灣日日新報社設置「速報臺」，每隔半小時便將最新開票結果張貼在各處，候選人也各自設置開票速報，持續更新票數。開票現場更湧入近300名關心選情的民眾，等待結果揭曉。(圖1)\n\n開票過程同樣充滿懸念。到了傍晚，雖然已經完成九成選票的統計，並確定17人當選，但最後一席仍懸而未決。直到整理完七百多張疑問無效票後，才確認由醫師李朝北取得第18席。",
+      "image": "assets/upload-8445ecfd-fb30-4a3a-9afa-393f946e3f14.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-8445ecfd-fb30-4a3a-9afa-393f946e3f14.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-99b53dba-8484-4111-a439-59cf20866ea5.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-43ec5c48-f718-48f1-a392-459206931da2.webp",
+          "credit": "鄧南光所拍攝之照片",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-d0ca6121-486c-417c-b47e-f978b3ba8556.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-f0bb4d7a-a30f-49b3-bddc-e16ad9e6cfc2.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxsjrow5",
+      "title": "選舉",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-18",
+      "summary": "",
+      "body": "1935年11月22日，日本統治臺灣屆滿40年之際，臺灣迎來首次地方議員選舉。在1920年代以來臺灣議會設置請願運動與地方自治運動的推動下，臺灣總督府終於開放部分地方議員由民眾投票選出。\n\n不過，當時並非人人都能投票。選民必須是年滿25歲、具有獨立生計、在當地居住滿半年，且每年繳納地方稅5圓以上的男性。女性與許多經濟條件較差的民眾皆被排除在外。臺北市會36席議員中，也只有18席由選舉產生，其餘仍由官方指派。\n\n儘管限制重重，選舉仍在臺北掀起熱潮。31位候選人競逐18席民選議員，透過競選傳單、政見演說等方式爭取支持。當時的臺北公會堂也曾舉辦候選人政見發表會。投票當天，全市近1萬9千名合格選民中，近九成前往投票。最終，律師蔡式穀(圖3)以1,245票成為臺北市第一高票當選者。\n\n相隔91年，改變的不只是選舉制度與競選方式，更是誰有權決定城市的未來。 當我們再次走進投票所，或許也值得回望1935年的臺北，思考今日看似理所當然的投票權，是如何一步步走入臺灣人的日常生活。\n\n延伸閱讀：\n王麒麟，〈1935年臺北市選舉初體驗〉，台灣學通訊，國立台灣圖書館，2020\n陳若蘭，〈臺灣初次地方選舉：日本殖民政府的制度性操作〉，《臺灣史研究》：第二十二卷 第三期 , 2015年9月",
+      "image": "assets/upload-91d1180c-4bda-44db-8006-2775b6d8e677.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-91d1180c-4bda-44db-8006-2775b6d8e677.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-e3a7140c-318d-4be0-b041-de5a5a224365.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-8c6439c6-b784-4bcb-98a8-e03e44340a45.webp",
+          "credit": "《台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-0b38dd88-d35b-44bd-9803-7d61a6300e61.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-308fbc7e-8ed5-4438-bae2-ee303b5ca242.webp",
+          "credit": "李火增所拍攝之照片",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
     }
   ],
   "issues": [
