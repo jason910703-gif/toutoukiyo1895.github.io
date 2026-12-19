@@ -3153,7 +3153,7 @@ window.CATALOG = {
     },
     {
       "id": "record-mxuaav82",
-      "title": "橢圓公園  水牛雕像噴泉",
+      "title": "橢圓公園水牛雕像噴泉",
       "type": "article",
       "category": "島都建築",
       "period": "",
@@ -3522,6 +3522,681 @@ window.CATALOG = {
         {
           "src": "assets/upload-1d8f83a1-7ae6-48ab-a7ba-5b64366533fe.webp",
           "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxub133p",
+      "title": "報紙出版 之二",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "接續前文，統整《台灣日日新報》一天的製報流程\n\n我覺得最有趣的是最後一張照片，新聞配達人應該是我們現在最難想像的身影，沒想到看起來這麼活潑奔放www，而且是要到報社領報才配送。\n\n六、對排好活字的版面進行校正。(圖1)\n七、將排好的活字製成大組鉛版。(圖2)\n八、將製作好的鉛版裝上輪轉機。(圖3)\n九、高速輪轉機一小時能印刷並摺疊8萬6千份報紙，如瀑布流水般不斷送出。(圖4)\n十、發送部的配達人們拿著報紙奔跑著出發送報。(圖5)\n\n\n延伸閱讀：\n李承機，〈臺灣近代メディア史研究序說〉，東京大學總合文化研究科地域文化研究專攻博士論文，2004。\n莊勝全，〈《臺灣民報》的生命史： 日治時期臺灣媒體的報導、出版與流通〉，國立政治大學台灣史研究所博士論文，2017",
+      "image": "assets/upload-d7b1a3d2-0e9e-49c8-be32-bb1cbaa8d5a4.webp",
+      "imageCredit": "《現存台日畫報》",
+      "images": [
+        {
+          "src": "assets/upload-d7b1a3d2-0e9e-49c8-be32-bb1cbaa8d5a4.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-44671840-e1d6-4deb-bfc1-6456fba3dec5.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-4e52cbb3-c066-43a8-8c1d-e71f90bda715.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-3f871b15-9010-4a2e-ab75-2b68d2250bc3.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-2ce07d9d-c78e-4ca3-b1b3-e2c1993c2c90.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxub3nnk",
+      "title": "報紙出版 之一",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "你有看過日治時期台灣最大報紙《台灣日日新報》發刊過程嗎?",
+      "body": "《台灣日日新報》是研究日治時期不可或缺的資料，同時擔任訊息流通、啟迪民智，甚至是意識動員的重要角色，故在發行量與出刊天數是決定一份報紙影響力的重要因素。\n\n而每日大量的時事、照片、創作文章甚至政令相關的內容，皆透過其報社的工作人員編輯、彙整乃至印刷流通。\n\n筆者一直很好奇《台灣日日新報》社內的工作流程與實況，近日終於在《現存台日畫報》上看到相關介紹與照片，內容不多，但能夠一窺記者、編輯、印刷工人們一天的製報流程!!\n\n一、翻譯海外發來之新聞電報。(圖1)\n二、透過電話接收台灣各地新聞。(圖2)\n三、編輯局的婦人部 (這部分不確定作用為何?) (圖3)\n四、編輯局在截稿前，將翻譯之電報、來電新聞等內容，整理並彙整成原稿，充滿著忙碌慌亂的氣氛。(圖4、5)\n五、看著原稿，忙碌地撿字。(圖6、7)",
+      "image": "assets/upload-727e38fa-ba0c-41fc-9426-52a38933d1e5.webp",
+      "imageCredit": "《現存台日畫報》",
+      "images": [
+        {
+          "src": "assets/upload-727e38fa-ba0c-41fc-9426-52a38933d1e5.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-ce8fab52-7bee-49d8-870e-178448cf93c2.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-0c262df2-8d1e-44c2-8b06-51d7a1926230.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-c5946f7a-c271-4461-96b4-67b1f33b6eba.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-86b638f9-6251-441b-adf7-3305262bf2ee.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-dead8df9-93d0-49c2-9898-897d3b7ee724.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-8dee1681-ee23-4117-928b-bde75a040d69.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxub6ela",
+      "title": "蜆採",
+      "type": "article",
+      "category": "島都之河",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "「一兼二顧，摸蜊仔兼洗褲」\n\n在島都河邊，每當退潮時，你便能夠看到大大小小的人們，彎下腰，手持竹籠，在濕潤黝黑的河床上尋找著東西(圖1)。\n\n位於台北市入船町的淡水河第一水門及「かき船」附近一帶，每逢退潮時分，溪水便會乾涸至河道中央，民眾甚至可以直接徒步涉水過河。因此，該處吸引了許多婦女與孩童前來採挖蜆仔(圖2)，場面顯得相當熱鬧。\n\n淡水河其他流域如川端、水源地附近你也能看到蜆採的人群(圖3)，甚至還有專門蜆採的船隻呢(圖4)。\n\n\n延伸閱讀：島都之河：匯流與共生，淡水河與臺北的百年互動，第四章，李宗信，〈肥美的時節：沿河漁業、養殖與生態環境的變遷〉",
+      "image": "assets/upload-4b5c1be5-aad1-4706-883f-05af74d7e625.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-4b5c1be5-aad1-4706-883f-05af74d7e625.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-80937cd1-bc76-486e-9fed-7f2d596b6d8d.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-d3aeace3-1f16-4dde-a335-bb3633c74aff.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-bf2a8fff-a87c-4dad-8d7b-e09c2b84d3f9.webp",
+          "credit": "《臺灣教育會雜誌》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxub84xk",
+      "title": "電梯娘",
+      "type": "article",
+      "category": "摩登女郎",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "你知道嗎，前陣子剛被列為古蹟、距今近百年的菊元百貨裡的電梯，有專為顧客服務的「電梯娘」嗎?\n\n「請往裡面挪動，請告訴我您要去的樓層──」\n「接下來是四階的布料、吳服類──」\n「五階食堂到了──」\n\n某個星期天午後，菊元百貨的電梯升降機裡，裡面塞滿了女性與小孩，呈現水洩不通的盛況。在推擠的人潮與極為昏暗的空間裡，籠罩著一股彷彿會令人感到壓迫的沉重氣氛。然而，與這間憂鬱的密室形成強烈對比的是那位用極為清亮高亢的聲音喊道的「電梯娘」\n\n或許每天必須讓這道鐵籠上下數百回吧，她總是保持著重覆著這些話語。這是一個毫無風景可言的職場，也是一項平凡至極的工作：\n\n「一開始的時候，很不習慣，甚至覺得這工作礙手礙腳討厭得不得了；但轉念一想既然是分配到的工作，現在已經完全釋懷，抱持著顧客至上的精神愉快地工作著。而且因為是一小時輪班一次，所以不像旁人想像的那麼辛苦呢！」\n\n「但有些人根本沒事會故意說些無聊的話調戲我們、或開玩笑把我們當作玩物的人，我最討厭了！雖說如此，但因為對方是客人，所以也不能讓對方出醜；不過說實在的，比起沒有客人，有客人反而比較能打發時間、比較不無聊呢，這算是我的小小願望吧……」\n\n不知道電梯娘的小小願望最後到底有沒有實現呢?",
+      "image": "assets/upload-f2316fe0-1adf-4310-88df-88cd0fac63aa.webp",
+      "imageCredit": "《大阪每日新聞 台灣版》",
+      "images": [
+        {
+          "src": "assets/upload-f2316fe0-1adf-4310-88df-88cd0fac63aa.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxub9lpw",
+      "title": "托缽僧侶",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "在島都的街頭，你能夠看到身著和式袈裟，手托缽，頭戴斗笠的僧侶們(圖1)──鞠躬彎腰、雙手合十，行者們斗笠下滴落的汗珠，是他們為島都、為真理奉獻的象徵。\n\n如1931年圓山臨濟寺的7名僧侶(圖2)於清晨出發，在臺北市的城內至末廣町、西門町一帶沿街托鉢，總計共獲有12圓81錢，這些僧侶希望能將這些善款作為慰問金捐贈出去，在這群托鉢僧中，有位還是《台灣日日新報》記者田中一二氏的弟弟。\n\n又如1940年3月由臺北州佛教會主辦的各宗派聯合托鉢活動(圖3)，各宗派僧侶及婦女團幹部總動員，高舉著醒目寫有「皇軍感謝」、「戰歿兵士供養」、「恤兵醵金」等字樣的笠標與教疏，第一天中午開始熱鬧地在城內巡行進行托鉢行腳，隔日又將在城西、城南，後面幾日則在大稻埕、萬華托鉢，市民們所捐贈的淨財將供作戰歿者供養及恤兵金使用。",
+      "image": "assets/upload-41f87616-0ee0-46c4-ab1b-7c9866b26753.webp",
+      "imageCredit": "《彩繪李火增》",
+      "images": [
+        {
+          "src": "assets/upload-41f87616-0ee0-46c4-ab1b-7c9866b26753.webp",
+          "credit": "《彩繪李火增》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-e7e3e6e4-6def-499c-8bc1-0f10a7357608.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-d6dccc71-4040-468c-93ee-f2a50463810f.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubbjuw",
+      "title": "宮古馬騎商",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "這是出現在島都北門前、世間極為罕見的奇特生意，這種商販的資本不過是一頭宮古馬，讓島都的少爺小姐們騎在鞍上，進行十分鐘的街頭漫步，藉此收取十錢的費用，可說是非常簡單極了的開業方式。\n\n這門奇特生意的老闆是一位年約五十上下、皮膚黝黑、名為平良方興的大叔。當旁人搭話調侃道：「你這是在搞什麼有趣的新把戲呀？」他便笑著回答：「雖然才剛開張一個禮拜，但也陸續有可愛的客人上門呢！」神情顯得頗為得意，圖片為平良大叔的宮古馬載著島都孩子漫步中的情景。",
+      "image": "assets/upload-d246a06d-616e-48ff-b070-3891114aacd4.webp",
+      "imageCredit": "《大阪每日新聞 台灣版》",
+      "images": [
+        {
+          "src": "assets/upload-d246a06d-616e-48ff-b070-3891114aacd4.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubdj5b",
+      "title": "鵜飼",
+      "type": "article",
+      "category": "島都之河",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "島都川端河邊的旗亭林立，香魚料理為當地的知名特產，而這些盤中飧從哪兒來的呢?其中便是來自鵜飼。\n\n在淡水河上，只見鵜匠熟練地解開交纏的絲繩，鸕鶿便紛紛潛入水中，將香魚一口「鵜吞」後再次浮出水面。夜水映照著鸕鶿拍打羽翼的身姿，是鵜匠將鸕鶿放在簡單的竹筏上捕撈香魚的情景。\n\n在川端開始進行的鵜飼是日夜都在進行的：白天是在河中張網以防魚隻逃跑，並放入鵜鶘；夜間則是點燃火把驅趕魚隻來進行捕獲，香魚、鯛魚、鱸魚等，不論是什麼魚，只要發現就會抓過來。\n\n古亭庄的鵜船情況有些不同，是高知地方的習慣，鵜匠胸前掛著魚籠、背上背著裝薪柴的籠子，左手操控繫著鸕鶿的手繩，右手拿著長柄的篝火，然後親自下水來使用鸕鶿。\n\n最早在川端進行鵜飼者為古亭庄石井三，1918年就開始計畫從支那福州試探性地引進了兩隻鸕鶿；使用牠們的人則是雇用內地長良川地區的熟練匠師。隔年紀州庵料理屋的平松德松也開始在古亭庄推行這項鵜飼，引進了三隻馴養良好的鸕鶿，全盛期每晚都有人希望體驗這項鵜飼而安排船隻出航。\n\n其收費標準為：白天上午7圓、下午8圓、夜間10圓。一艘船上會搭載2名鵜匠和4隻鵜鶘，因此6、7個乘客可以輕鬆乘船。而且捕獲到的魚可以作為伴手禮帶走，或者請店家當場料理上桌。\n\n\n延伸閱讀：\n島都之河：匯流與共生，淡水河與臺北的百年互動，第四章，李宗信，〈肥美的時節：沿河漁業、養殖與生態環境的變遷〉",
+      "image": "assets/upload-87d4aed0-f20e-4dc2-b39e-ae686dcbc9d0.webp",
+      "imageCredit": "《日本地理風俗大系　第十五卷》，1931",
+      "images": [
+        {
+          "src": "assets/upload-87d4aed0-f20e-4dc2-b39e-ae686dcbc9d0.webp",
+          "credit": "《日本地理風俗大系　第十五卷》，1931",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-b50cd96e-937d-4401-a88c-136fa08b21a7.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-7048c4a7-04d6-4fb9-90a4-f7ec7e227ca0.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-e4c8ad5d-3ca9-434d-b90a-34e7b23ec0a9.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubfdcj",
+      "title": "靜肅地帶",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "1937年起的島都，你能夠在醫院、學校附近路段看到豎立在旁、高約四尺、寫有紅色「文」、「十」字樣以及「嚴禁製造高音噪音」注意事項的警察標識十字立牌。\n\n不論白天黑夜，設為靜肅地帶的區域一帶全面禁止各種噪音。不論是煙花、爆竹，抑或是葬儀時或廣告用的樂器、甚至連收音機、蓄音機也禁止使用，更不用說計程車或巴士的胡亂按鳴。\n\n設立前，台北南北兩警察署調查應該指定為肅靜地帶的場所時，湧現了大量的申請，照這樣下去簡直整個城市都要變成肅靜地帶了，未免太過嚴苛，而且效果恐怕也不大；因此，台北市役所後來決定僅指定學校、醫院等作為主要設置的場所。",
+      "image": "assets/upload-d74c313c-5946-41b7-9115-8c36287f4fa2.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-d74c313c-5946-41b7-9115-8c36287f4fa2.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-8c871ad1-4964-49fc-ad27-cb70e241b17b.webp",
+          "credit": "《大阪朝日新聞 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-ebdc9647-a013-45b4-8b0f-ae757ca6d6c3.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubh4b4",
+      "title": "花火大會",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "你知道日治時期台北也有壯觀的日式花火大會嗎?🎇",
+      "body": "地點便是1930年代依傍著新店溪、當今古亭河濱公園一帶，\n\n最早在1932年10月，島都郊外的川端町因舉辦了秋季賽馬，加上舉行川端町下水竣工落成式，為了宣傳川端町，交由下水創設組合主辦慶祝園遊會，計畫從河對岸的中和庄施放煙火，並在川端町的街道上懸掛燈籠，當晚的川端町洋溢著濃厚祭典氣氛。\n\n1934年8月，川端町會與青年團為了使花火大會成為臺北市的一大名物，特別獲得臺灣爆竹公司的援助，並安排盆踊等餘興節目，獲得熱烈歡迎。至此成為島都的慣例活動。\n\n到了1936年，成為島都夏夜名物的川端花火大會，改由台北市役所主辦，前來納涼的遊客將點著燈籠、或將船隻停泊在川端河面各處(圖1、2、3)，數量達數萬具之多。晴朗的夜空中綻放著五彩繽紛的圖畫，花火種類共有25組，包含260發高空煙火，造型煙火則有如聯字棚、牽牛花棚、花車、車輪花、螢亂玉、水中金魚、菊花壇、滿天星、蜂炮、大雪花等，成為了島都的「川開節」。\n\n可惜到了1937年，原先已呈慣例舉辦的花火大會，適逢時局，決定無期限延期，此後便再無相關活動的消息了。 \n\n漆黑的夜空中猛然綻放的五彩繽紛之花，還是灑落四散的銀星？\n屋形船上懸掛的燈籠在涼風中搖曳生輝，譜寫出一曲清涼的交響樂章。\n如今我們只得從報導的詩句中遙憶百年前的川端別景。",
+      "image": "assets/upload-eb8fcde7-ef35-46bc-b27f-f5beeed29eb4.webp",
+      "imageCredit": "《大阪每日新聞 台灣版》",
+      "images": [
+        {
+          "src": "assets/upload-eb8fcde7-ef35-46bc-b27f-f5beeed29eb4.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-1ab08f4e-35de-42d9-af90-1751ebad9404.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-78520213-4440-4388-a37d-9e30a7398cfe.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubiwjk",
+      "title": "かき船",
+      "type": "article",
+      "category": "島都之河",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "最晚在1920年代島都夏季，鄰近第一到第三水門間，有數艘房型木造船屋在淡水河上載浮，是個八間四疊半座敷大、別具情趣的かき船。\n\nかき船，又稱牡蠣船，最早可追溯至17世紀日本，是一種停泊於河川沿岸、以和船改造而成的日式飲食店，主要提供牡蠣料理。其特色在於將「船舶」與「飲食空間」結合，顧客直接在停泊於河岸的船上用餐。明治時代後發展至東京、大阪等都市，至昭和初期達到150艘以上，戰後則因飲食業陸上化等因素迅速衰退。\n\n在島都的かき船上，提供炸牡蠣、牡蠣飯、土手燒、清酒等美食，據說這裡的牡蠣全都是從內地特別訂購寄送過來的。這裡還備有電話，無論想要點什麼樣的料理、或是藝妓、娼妓，只要吩咐一聲便會立刻飛奔而來。\n\n目前已知的かき船數量全盛期高達三家，名為ニコニコ、いちやま、きまま碇，經營者多為遊廓、料理屋相關業者，開設初期，由於意外地客源很好，因此便有人欲著手建造更大的かき船，但由於開設在淡水河上，每當河水氾濫時，極有沉沒毀損的風險(圖4)，是個讓人又愛又恨的商機啊……",
+      "image": "assets/upload-a8f57f6f-0dcf-4cfe-907a-4c1eacf79357.webp",
+      "imageCredit": "《台灣藝術新報》",
+      "images": [
+        {
+          "src": "assets/upload-a8f57f6f-0dcf-4cfe-907a-4c1eacf79357.webp",
+          "credit": "《台灣藝術新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-a4170c19-5cf0-403c-95c6-44622ad0fdf6.webp",
+          "credit": "《台灣藝術新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-e219771d-d74d-461b-ac97-79a5ce0f5f39.webp",
+          "credit": "《臺北市職業別明細圖》，1928",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-55b32a81-d854-42dd-8a55-6d9c73da34ac.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-617340e7-402a-4165-b574-c5dd94f3b228.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-4cb8a435-8567-4554-96bc-1f991c37f7d9.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-470e45f3-1e9c-495d-b411-eca0eb79a663.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubllso",
+      "title": "引揚",
+      "type": "article",
+      "category": "島都戰事",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "隨著日支事變全面爆發，那些原先在支那經商、生活而引揚回來的在留邦人，想必對島都環境不熟悉的人不在少數。\n\n因此，1937年8月臺北市役所社會課在市營公車待合所的一角設置了「在支那人引揚者案內所(圖1、2)」，由課員分成兩班交替出勤，為引揚者提供通行證、乘車導引、租屋、旅館、免費住宿等相關諮詢，以及兌換外幣、就職、救護等照顧工作。\n\n待引揚作業將全部完成後，上述的案內所將於移轉至市社會課內，繼續受理所有引揚民的諮詢。市當局每週一會從市內信託業者、旅館組合等處接收空屋報告，並與針對經營無能力者提供收容的寺院、會館等收容所保持聯繫，以確保萬無一失。\n\n另外，自引揚開始以來，東本願寺台北別院組織了引揚邦人慰問隊，連日在基隆碼頭進行迎接、搬運行李協助、住宿慰問等工作，圖3即為在東本願寺台北別院休息中的引揚邦人與其孩子們。",
+      "image": "assets/upload-a455bb79-063d-4645-a95c-60a71ea20ab3.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-a455bb79-063d-4645-a95c-60a71ea20ab3.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-4e957138-9112-46d2-a626-352cacc40ad4.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-e1a4e1d2-9a17-4594-b541-35e7003861ff.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubn70t",
+      "title": "植木店",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "花卉盆栽可說是島都夏日裏不可或缺的風雅之物。由於台灣暑氣期間漫長，因此其欣賞樂趣的永續期間也跟著拉長，植物的生命力也能維持得更久。\n\n在台內地人喜好南國特有的草木，擺在庭前賞心悅目，放在窗邊或置於書桌上，足以撫慰因讀書而疲憊的身心。\n\n每到島都新年，市內的植木店紛紛開設，並陳列了各式各樣的新年盆栽。島田新花園在新起町的檢番後方開設了店鋪，古亭庄的百花園則在憲兵隊旁開設了分店。島田則照例陳列了豐富的松樹盆栽，並以打八折來販售。然而，由於1922年內地的花木成本逐年攀升，像帶花的梅花更是貴得離譜，若加上昂貴的運費，在臺北就變得很難賣得動。\n松竹梅的組合植栽，小盆的約在2圓上下，一般的則約4、5圓；小型松樹盆栽從4、5圓起跳，若是古木等級的通常則要10圓左右，其他如山茶花、茶梅等則相對便宜。至於福壽草單朵約7、8錢起跳，上等的則要十幾錢。\n\n附圖為橢圓公園周圍的植木店(圖1、2、3)，新年在大稻埕也能看到賣水仙的植木店家(圖4)",
+      "image": "assets/upload-f3ec9c92-7e32-4a37-a049-a0dd6471a9e0.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-f3ec9c92-7e32-4a37-a049-a0dd6471a9e0.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-e3e8d0b5-ed6c-486b-a841-eff213572f50.webp",
+          "credit": "《彩繪李火增》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-0d10c645-6ac7-4c58-b904-745c32796713.webp",
+          "credit": "《彩繪李火增》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-241dc80c-f12d-4aac-ab88-a505472b4019.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubox1e",
+      "title": "活字鑄造",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "《台灣日日新報》社的活字鑄造部的工作，絕對稱得上是夏天與酷暑搏鬥的人們。照片裡能夠看到滿身熱汗的鑄造師低頭鑄造字模(圖1)，完成品則排列在台灣日日新報社二樓的架上(圖2)。\n\n鑄字時，必須隨時將鉛的溶解與冷卻時間關係銘記在心，並以相同的速度操作。雖然只使用極少量的石炭，但社內並排運作的五臺鑄造機散發出相當驚人的熱氣，伴隨著工作的痛苦，工人們僅穿著一件襯衫或是打赤膊，一天平均在一臺機器上鑄造約一萬個活字。\n\n在報紙印刷期間，活字鑄造是一項非常忙碌的工作，雖然丟失的活字不多，但由於磨損的活字無法重複使用，因此每天都有大量的新舊活字需要進行替換，也因此報社內設有鑄造部，從早到晚源源不絕地製作出新的活字。\n\n30位男女職工分工合作，包含負責鑄造者、挑選活字者、以及為成品活字進行拋光者等。新造而帶有光澤的活字堆得高高的，雖然是給人感覺鈍重的鉛，卻四處反射著銳利的光芒。",
+      "image": "assets/upload-aeececd3-5402-4daa-a7cc-bd852911927f.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-aeececd3-5402-4daa-a7cc-bd852911927f.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-a7a9249d-0ec9-4f14-8b59-b71819180628.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubq4lr",
+      "title": "春聯賣",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "對本島人而言，由於農作的關係，舊正月並不容易被廢除。因此，島都的本島商人透過新舊正月的大拍賣來進行兩次準備。圖片中是在大稻埕、象徵喜慶的門聯陳列販售的情景。\n\n一組三枚的門聯價格從五、六錢到十錢左右，神位對聯則從一對四、五十錢到一圓左右，每種都賣得極好，因此寫春聯的書法家們忙得不可開交。圖4則能看到本島人正在貼春聯的情形",
+      "image": "assets/upload-f68dbd7d-a181-49e3-8cc9-f01ddb2afcba.webp",
+      "imageCredit": "《現存台日畫報》",
+      "images": [
+        {
+          "src": "assets/upload-f68dbd7d-a181-49e3-8cc9-f01ddb2afcba.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-038a1268-bef8-4554-a5cd-79fc56a60faa.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-dd323978-6642-45a3-a175-7d6cde8a9a1a.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubrl6l",
+      "title": "防諜看板、廣告、裝飾",
+      "type": "article",
+      "category": "島都戰事",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "在1941年，作為帝國南方門戶的台灣、旨在達成本島防衛完璧的防諜週間在全島同步展開，由官廳主辦的電影講演會、演習等各式的活動，以及各類宣傳在全島各地同步展開。\n\n在島都臺北市中，熱鬧大街的要道各處紛紛懸掛、設置了標示該週的引幕、立看板與垂幕；市內的廣告業者們凝聚為一體的商業美術協會也以精美的廣告看板共襄盛舉，市營公車、計程車、人力車也在車內外貼上了印有標語的三角旗與海報，給予那些自認為「一言千里」卻不知謹言慎行、口風不緊的太太們無言的警告。\n\n此外，商店街的櫥窗裝飾也彷彿在競賽般展現防諜裝飾，宛然呈現出一場街頭防諜展的景象；另一方面，電影院與劇場也照例開始放映幻燈片，並在廣告傳單與看板中印上標語，館內外則懸掛著街頭的防諜立看板，甚至連紅綠燈都成為防諜看板的設置對象(圖1、6)。",
+      "image": "assets/upload-d6f0875a-67a4-446d-94e0-6b8ac18d7d9b.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-d6f0875a-67a4-446d-94e0-6b8ac18d7d9b.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-60e49ceb-48c6-41ef-b56a-5422de3bbe2d.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-3caf805c-7270-4dc3-867b-90886d585b1b.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-66e3d920-5237-4193-b5da-3be108330445.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-f58388b1-49bc-4361-9f7d-1d216fe9efcb.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-b558170a-8c26-4c8d-8d99-003eb7239c89.webp",
+          "credit": "《大阪朝日新聞 台灣版》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubtrgh",
+      "title": "金屬獻納 西本願寺銅鐘",
+      "type": "article",
+      "category": "島都戰事",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "大東亞戰爭爆發，1941年的台北西本願寺的正堂前，幾名工人汗流浹背地將梵鐘吊起、挪動香爐。不久後，這兩件物品被裝上貨車，運往「臺灣故銅屑統制會社」的倉庫。\n\n這是響應古銅古鐵回收運動，該寺廟率先獻納總計重達1噸的「沉重赤誠」。梵鐘與香爐上刻著「至道宮光緒十五年吉月、台北機關局製造」的字樣，兩者皆作為清朝時代的遺物被移交至該寺。\n\n「自從開始回收大約一個月以來，光是軍司令部就收集相當多的廢鐵，這裡面其實有不少具有骨董價值的物品，大家拋開了對特定物品的留戀，像這樣連日將獻納品帶過來呢。」工作人員一邊撫摸著生鏽的古鐘，一邊如此訴說著。",
+      "image": "assets/upload-776fb164-6e78-43d7-a5f5-8b2479104c7c.webp",
+      "imageCredit": "《大阪每日新聞 台灣版》",
+      "images": [
+        {
+          "src": "assets/upload-776fb164-6e78-43d7-a5f5-8b2479104c7c.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubvn3f",
+      "title": "名譽之家 燈籠",
+      "type": "article",
+      "category": "島都戰事",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "懸掛在島都居住家族門口、訴說著無上名譽的大提燈，是向中日戰爭的島都戰死者致敬的象徵，路過的人們會低頭致意，可謂是在島都不斷加深對銃後國民感謝之情的標誌。\n\n市內所有寫著「名譽之家」四個大字的大提燈，全部都是由新起町二丁目35番地提燈雨傘商「柏屋商店」的柏定松先生(圖2)一人所製作，並向相關部隊全數寄贈，且從不署上自己的名字，完全作為默默無聞的幕後功臣持續奉獻著，深受遺族與鄉軍會的感謝。",
+      "image": "assets/upload-5bb3a8b3-19db-4e59-9ee1-2f2db6c74ae2.webp",
+      "imageCredit": "《大阪每日新報 台灣版》",
+      "images": [
+        {
+          "src": "assets/upload-5bb3a8b3-19db-4e59-9ee1-2f2db6c74ae2.webp",
+          "credit": "《大阪每日新報 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-dc7f8c80-2a7a-4b01-a07e-60b02deee030.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-f9725e27-8154-4cbe-9cef-6aef372dbf42.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxubyjsi",
+      "title": "電話交換娘",
+      "type": "article",
+      "category": "摩登女郎",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "「摸西摸西——請問幾號？二十六號?」\n「怎麼還沒通！到底在搞什麼？」\n\n一雙雙如小白魚般細嫩的手指在交換局的交換臺上飛快移動，下從13歲、上至24歲正值青春年華的少女們整齊排列在榮町的電話交換局裡，由於悶熱與極度耗費神經的心理壓力，讓她們原本精心妝扮的花容月貌全被汗水浸濕，僅能靠著背後九台電風扇送風降溫(圖3)。\n\n這間容納了150名電話交換娘(其中50名是本島人)、每50人為一班輪流忙著電話交換的室內，每兩人必須負責高達300號條線路，面對源源不絕打進來的電話，連分心看向別處的時間都沒有，背後隨時有主管盯著\n\n1935年島都市內的電話加入數為4,660戶，一天總通話次數高達95,000次，換算下來每支電話一天平均要打進20次。在內地，繁忙的城市一天平均才約7次左右。據說一天之中最忙碌的時刻是下午一時左右。到了正午往往會稍微閒散一些。這大概是因為中午是用餐時間、呼叫電話減少的緣故吧。\n\n薪資方面為日給制，小學畢業者的日給為五十錢至五十五錢；高等小學校畢業則為五十五錢至六十錢。至女學校畢業者大約為六十錢至七十錢左右，平均大約是一圓十錢左右。\n\n電話交換絕對不是輕鬆的工作，更何況這群從業人員全都是纖弱的少女。或許這也是為什麼這工作流動率相當高，呼叫的民眾應該懷著充分的同情心，親切且明確地報出呼叫號碼。",
+      "image": "assets/upload-6fb1e3cf-5321-49e8-8e25-c93cb947ecb4.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-6fb1e3cf-5321-49e8-8e25-c93cb947ecb4.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-e13a2f1c-33e9-4671-8274-cb248ce5a558.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-1b7c9285-1c22-42d5-934c-0e87eb9dcf92.webp",
+          "credit": "《台灣日日新報》",
           "caption": ""
         }
       ],
