@@ -1951,7 +1951,7 @@ window.CATALOG = {
       "id": "record-mxskoxwr",
       "title": "鍛冶屋",
       "type": "article",
-      "category": "庶民生活",
+      "category": "庶民職業",
       "period": "",
       "year": null,
       "date": "2026-12-18",
@@ -2848,6 +2848,680 @@ window.CATALOG = {
         {
           "src": "assets/upload-ab09810f-0619-41a3-965e-3e3693c87897.webp",
           "credit": "《民俗台灣》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxtrq3mv",
+      "title": "路邊攤 炸天婦羅",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "在島都台北，迎合小資趣味的座敷天婦羅雖說是有的，但你有看過露天的「天婦羅」店嗎？\n\n炸天婦羅路邊攤乍看之下或許會讓人提不起食慾、懷疑這到底能不能買來吃，不過在內地人居住的街區一帶，這可是風靡各大街道的熱門小吃，炸油使用的是南京豆油，食材則有以豬肉為材料的製品、魷魚、豆腐以及用水泡軟的乾魷魚等。\n\n雖然帶有一點獵奇的風味，但品嚐起來卻意外地清爽且別具風味。價格方面，從最低的一錢到極上等的五錢左右都有，因此只要掏出一枚十錢銅板，大概就足夠當作正餐的飯錢了。\n\n當時的記者認為，世上的天婦羅，若不曾親自試吃過這一味──恐怕就不能算是真正的行家了吧！",
+      "image": "assets/upload-cbd1d62a-10dc-445f-9cd4-505ef2de4229.webp",
+      "imageCredit": "《大阪朝日新聞 台灣版》",
+      "images": [
+        {
+          "src": "assets/upload-cbd1d62a-10dc-445f-9cd4-505ef2de4229.webp",
+          "credit": "《大阪朝日新聞 台灣版》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxtrrq23",
+      "title": "路邊攤 飯店 之三",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "日治時期島都的飯店，也成為立石鐵臣描繪的台灣風俗之一，以下是立石鐵臣在《民俗台灣》上對飯店的介紹\n\n「大稻埕永樂市場裡鱗次櫛比的飲食店之一。希望大家注意眼前四個人的腳下。總之呈現出了皮鞋、草鞋、足袋、赤腳這四種類型。這是寫實的刻畫。邊走邊看，豬腳、鴨肉、冬粉、鮁魚、排骨酥、鹹粥、蚵仔麵、員子湯、黑蛋湯、白粿湯——雖然肯定還有不少漏看的，但首先映入眼簾的就是這些名字的食物與飲料。其中也有用國語發音連我都讀不出來的。而那些讀不出來的，反而看起來更美味、更有魅力。」\n\n看來台北的美食也征服了立石鐵臣的胃呢!!",
+      "image": "assets/upload-a4578a75-8339-453e-acac-b93936e402e5.webp",
+      "imageCredit": "《民俗台灣》",
+      "images": [
+        {
+          "src": "assets/upload-a4578a75-8339-453e-acac-b93936e402e5.webp",
+          "credit": "《民俗台灣》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxtrsylj",
+      "title": "路邊攤 飯店 之二",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "剛把飯盛進一碗五錢的丼碗裡，雖然盛好是好，但接著竟用油垢髒汙的右手將碗口抹了一圈，將滿出來的飯堆得高高的，多餘的飯則刮落回大桶的飯櫃中，交給身為顧客的苦力君，隨後用前襟隨手擦了擦手。三錢、五錢、十錢的臺灣料理就任由蒼蠅聚集、暴露在桌面上。耳根處殘留著五、六根毛的豬頭，浸泡在泛著黑亮油光的湯汁中，被大鍋的熱氣包圍著，咕嚕咕嚕地沸騰著。\n\n上述是內地人記者對於本島人飯店(飲食店、簡易食堂)的描述\n而大稻埕飯店生意興隆的秘訣是什麼？就是薄利多銷。市面上的料理屋一盤咖哩飯要價三十錢甚至五十錢，這裡只要十錢就能解決；在這裡盛價五錢的飯，抵得上市面上十錢的價值。\n\n在飯店裡，喧鬧、嘈雜，一邊喝酒一邊吃東西，一邊低聲交談著賭博的事。甚至會巧遇在刑務所裡一起待過的舊友，開懷大笑、尋歡作樂，伴隨著這股滷豬肉的香味，他們形形色色的社會相在此展現無遺。\n\n大約凌晨四點半左右，市場四周的大門一齊打開，佇立在泥海中的數百名苦力們，便如怒濤般湧入，開始鑽進包括三十六家飲食店在內的攤販飲食店裡填飽肚子。每天人數高達兩千名，難怪利潤如此微薄。\n\n但不可否認的是，內地人難免對這般景象抱持負面看法：\n\n抬頭望向對面，只見一個穿著汙穢衣物、繫著豆絞木棉兵庫帶、年約五十的內地人男子正咕嚕咕嚕地喝著杯裝酒；戴著歪帽子、一副流氓氣息的本島人狠狠地吐了一口濃痰，橫搖大擺地從旁走過。在那裡卻完全找不到任何具有思想覺醒的東西，這究竟該算是他們的幸福，還是永遠的謎團，連我也不知道。",
+      "image": "assets/upload-836d48a4-575d-46f9-9762-37748c25981d.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-836d48a4-575d-46f9-9762-37748c25981d.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxtruhsi",
+      "title": "路邊攤 飯店 之一",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "本島人勞動者──也就是俗稱「苦力」的勞動階層，在中午用餐時，往往會在工作地點克難地煮粥來吃，不然就是奔向「飯店」。\n\n這裡所指的「飯店」，是專門以本島人勞動者為主要客源的本島人專屬簡易食堂，堪稱是能隨時滿足需求、填飽肚子的地方。各大重要都市皆設有此類「飯店」，在臺北則分布於萬華與大稻埕一帶。\n\n若以臺北市永樂町的某間「飯店」為例來觀察其營業面貌，該店自領臺之初便開業營運至今。營業時間大抵從清晨6點左右持續到晚上7點左右；早晨僅有5到10位客人，但從上午11點左右到下午2點左右，客人絡繹不絕。\n\n苦力、拉車工、人力車夫等食量驚人的健啖家，一端上桌，那份量也在瞬間被一掃而空；他們動輒吃下兩三的大碗公米飯或稀飯。若拿內地人的飯量與之相比，本島人的單單一個飯碗，大抵相當於內地人的兩、三碗分量。\n\n至於其副食，則全憑個人喜好，有豬肉、魚類等各式選擇；魚類之中，紅鯛魚一盤5錢，鱶魚一盤3錢，豬肉則是根據分量來計價。米飯每碗3錢，稀飯每碗2錢；因此即便點米飯來吃，也只需花費9錢，若吃稀飯則6錢便綽綽有餘。將飯錢與副食費加總起來，大約只要10錢上下就能填飽肚子，然後投入工作。\n\n在這樣的「飯店」裡，一天究竟要煮掉多少米？又能從中賺取多少利潤呢？雖然每天煮米的數量各有不同，但大抵是以1斗5升為基準，平常約接待50、60位客人。",
+      "image": "assets/upload-91794fc6-f18e-4afa-9f47-fbf7e4f86ac2.webp",
+      "imageCredit": "《台日畫報》",
+      "images": [
+        {
+          "src": "assets/upload-91794fc6-f18e-4afa-9f47-fbf7e4f86ac2.webp",
+          "credit": "《台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-09eef4d3-69dc-4e0a-8a7c-f90c1a4b7fae.webp",
+          "credit": "《台日畫報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "《台灣日日新報》",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxu9w08o",
+      "title": "金魚屋",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "現在台灣的夜市攤商五花八門，特定的攤販總是聚集著人潮，但你曾有察覺，有一個種類的店家百年前便出現在台灣，經營模式甚至沒有太大變化!!\n\n1909年的漢文日日新報報導：\n\n邇來天氣炎蒸居恆鬱鬱。夜分多有散策乘涼者新起街市場。四面宏敞。尤為消夏一好去處。且其構內設有種種夜店。自一昨夜起。有花木、金魚、玩具、果物等約二十餘所。\n\n文中提及的金魚，便是現今的撈金魚\n\n因此在百年前島都的西門市場夜裡，你能夠看到金魚屋商販將大大小小的盆皿放置於地上，在電光的照射下，盆中的各式金魚五彩斑斕。抱嬰婦女、孩童、戴帽紳士紛紛蹲在攤販周圍，觀察著金魚優游其中，真紅色的鱗片在水中輕快地勾勒出柔和的光影，天真無邪的孩子手中拿著撈網在後面追趕著，不知為何，讓人聯想起充滿雅趣的棉繪的一景。\n\n除了撈金魚，金魚屋也提供直接購買各式品種的金魚，琉金、出目金、蘭壽、和蘭等充滿愛嬌的品種金魚，正極力討好著圍觀少爺與小姐們的歡心。價格一隻3錢到50錢左右不等，若是一年生的成魚，甚至也有要價約5圓的高級品。",
+      "image": "assets/upload-a276c8e6-c78e-4a08-b8d4-440c8c29e68a.webp",
+      "imageCredit": "《現存台日畫報》",
+      "images": [
+        {
+          "src": "assets/upload-a276c8e6-c78e-4a08-b8d4-440c8c29e68a.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-3aae2dcc-8525-40e8-b21f-9c61771ad789.webp",
+          "credit": "《大阪朝日新聞 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-8522cac6-a223-4a1f-a57b-11583004461f.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-eee767b0-1b17-4815-a1d3-4bdca91118b1.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-d9d16271-4acc-461f-85cf-30314620f018.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-9583dd03-5eef-4960-aba3-ca1b99a910b3.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxu9zfnu",
+      "title": "踏切 / 平交道 之二",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "接續前文，介紹了島都最繁忙的平交道以及等待的人們。\n\n這次想跟大家分享的是日治時期台北各區域的平交道實際照片。\n\n或許我們可以把平交道、鐵道視作切割、分離當時台北各區域的因素之一。\n\n而值得省思的是，日治時期鐵路的出現後，頻繁的車禍，加上平交道成為島都人們新的自殺方式，平交道也在報導上被稱作：「魔の踏切り」\n\n縱貫鐵路就這樣橫穿市中心，當時的市民甚至出現是否能鐵路高架化，還是將火車站遷移的聲音呢!",
+      "image": "assets/upload-bc44f1e0-9fa9-441b-b373-d38f4f01b602.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-bc44f1e0-9fa9-441b-b373-d38f4f01b602.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "御成町平交道(敕使街道梅屋敷旁)"
+        },
+        {
+          "src": "assets/upload-237ffaa3-1fdf-4a36-a07a-fd50e4ee94a9.webp",
+          "credit": "李火增所拍攝之照片",
+          "caption": "橢圓公園平交道"
+        },
+        {
+          "src": "assets/upload-9036fbf7-77b8-4031-9e18-6e3ad342feb1.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": "御成町平交道(敕使街道梅屋敷旁)"
+        },
+        {
+          "src": "assets/upload-6d4f51f9-aee2-4ad2-9813-fdd38cd8631f.webp",
+          "credit": "李火增所拍攝之照片",
+          "caption": "北門町鐵道部前平交道"
+        },
+        {
+          "src": "assets/upload-8adb9091-1713-4e74-8261-c3e92a3ddc92.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "宮前町平交道"
+        },
+        {
+          "src": "assets/upload-f90ec022-72f4-4ee8-99da-f80e3e8e71ec.webp",
+          "credit": "待確認",
+          "caption": "橢圓公園平交道"
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxua5ees",
+      "title": "紅綠燈",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "在日治時期台北，真正符合我們認知的中紅綠燈形象的，是在1940年10月底，島都御成町勅使街道上，有著全臺北市僅此一座、同時也是全島唯一一座的自動交通整理機，由台北市政府土木課建造。當時記者更是將她形容為「會眨眼的信號機」\n\n綠、橙、紅色的美麗燈火不斷對汽車閃爍，同時也懸掛著寫有「進め」、「注意」、「止れ」字樣的木牌；而行人與馬車則在不發一語的交通巡查指揮下，整然有序地通行著。\n\n但有趣的是，開始使用半年後，全島唯一的自動交統整理機開始僅亮起橙燈，行經街頭的人們與車陣，都對這座信號機視若無睹地來往著——明明難得被建造為全島唯一的一座，卻彷彿被遺忘棄置了一般……\n\n這是由於當時原本預計在早晚的尖峰時刻供雙向使用，但御成町這條馬路是三線道，十分寬闊且沒有交通問題，再加上該交通整理機附近剛好設有公車站，車輛才剛在車站停下、起步後不久，又必須馬上停下來，為了稍微減少汽油的消耗，於是取消了『Go・Stop』的運轉，改為僅亮起注意信號。但現在僅僅偶爾作為市民交通的參考。\n\n當時記者指出，如果把它建在京町、榮町或大稻埕的繁華鬧區，其實際效用會更大。",
+      "image": "assets/upload-024b5dbe-7001-458c-9ef5-8bb18915cd94.webp",
+      "imageCredit": "《大阪朝日新聞 台灣版》",
+      "images": [
+        {
+          "src": "assets/upload-024b5dbe-7001-458c-9ef5-8bb18915cd94.webp",
+          "credit": "《大阪朝日新聞 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-e674a09d-accd-48de-a160-295090b43fd3.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxua766z",
+      "title": "交通標示器",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "你有看過日治時期島都的紅綠嗎?",
+      "body": "你有看過日治時期島都的紅綠嗎?\n\n老實說這並不是我們今認知上的「紅綠燈」，但卻是已具備交通整理的功能。\n\n在1935年，島都首支紅綠燈──「交通告示器」是由臺北市自動車組合捐贈而製作完成，設備費共七百圓。最初對於要設在車站前還是菊元百貨前曾有過爭論，但為了賦予民眾交通常識，決定往來最為繁雜的後者最為適合。\n\n除了菊元百貨，1936年，建成町有一輛酒駕的客車撞倒了一六軒所捐贈設置的交通標示器，可見交通標示器已逐漸普及至台北的其他區域。",
+      "image": "assets/upload-d25d96f1-b4dc-45c2-b048-ed53c0835b35.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-d25d96f1-b4dc-45c2-b048-ed53c0835b35.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-34c84389-6f52-414f-8ca1-30fb5967482f.webp",
+          "credit": "《大阪朝日新聞 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-2e41ae7b-1936-4985-8c53-1910424919ee.webp",
+          "credit": "《臺灣畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-17904b88-8fab-4d50-8fb3-3424d1c5ba5f.webp",
+          "credit": "李火增拍攝之照片",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxua9ydo",
+      "title": "派出所",
+      "type": "article",
+      "category": "島都建築",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "",
+      "image": "",
+      "imageCredit": "",
+      "images": [],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxuaav82",
+      "title": "橢圓公園  水牛雕像噴泉",
+      "type": "article",
+      "category": "島都建築",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "你知道嗎，現在西門町成都路與中華路交叉路口，在日治時期曾設有一座雕像，雕像下會還有光著身子的孩童騎坐在水牛石雕上戲水嗎?\n島都浮世66 【橢圓公園水牛雕像噴泉】\n\n與我幾天介紹的銅像有關，在橢圓公園祝辰巳雕像的基座，其實還設計了數個水牛頭的雕塑，水牛口中還會噴水而出(圖1、2)。\n\n橢圓公園的興建過程我還未細究，但從相關圖片和報導，都能夠看到有孩童在雕像下的水池戲水(圖3、4)，除了雕像下，周圍也圍繞著大大小小的水池，甚至還會有牛跳進去消暑呢!!(圖5)\n\n當時報導還有這樣的描述：\n\n辻(橢圓)公園的小池塘簡直成了孩子們的游泳池。光著身子的孩童在十字路口正中央嬉鬧胡搞，實在是成何體統。赤身裸體與隨地大小便等歪風彷彿四處蔓延。走在街上，經常能聞到陣陣尿臊味。(圖6)",
+      "image": "assets/upload-cab3bf61-ef05-416d-8d7a-b09b250b1837.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-cab3bf61-ef05-416d-8d7a-b09b250b1837.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-70319512-7419-4bc1-9488-d79e1472e5b5.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-586bf28c-5430-4dd4-9ab9-8c696f6d7ddf.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-59dc4e83-b065-4026-a2a9-d6d0dacfe8da.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-ac93a436-f8d1-49d3-9701-02430bb06c1c.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-dda2192b-d238-47b3-a14e-f29d66b47868.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxuaekd0",
+      "title": "銅像 之二",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "走在島都的街道、公園等地，便會發現各處矗立著銅像。這些銅像無不帶著古老的歲月痕跡，訴說著昔日的故事。然而，能夠映入一般大眾眼簾的銅像，大約只有十座左右，其餘則設置於學校校園內或其他特殊場所。\n\n似乎日治時期的人們與現今不同，難以察覺在島都設置銅像的象徵作用與殖民性，今天接續介紹剩下在島都銅像們及其設置地點。",
+      "image": "assets/upload-e0e22b17-aafe-4012-a43b-c1489f26aa8b.webp",
+      "imageCredit": "《現存台日畫報》",
+      "images": [
+        {
+          "src": "assets/upload-e0e22b17-aafe-4012-a43b-c1489f26aa8b.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "巴爾頓（水源地）"
+        },
+        {
+          "src": "assets/upload-e33e1438-090e-4610-88bd-237ec9f0aeb8.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "長谷川謹介（臺北驛前）"
+        },
+        {
+          "src": "assets/upload-56d79fa9-d767-4f9a-9e16-93d8468a3a5b.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "水野遵（圓山公園）"
+        },
+        {
+          "src": "assets/upload-5d778a2d-c96e-49f5-8dfa-33773c018533.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "柳生一義（新公園）"
+        },
+        {
+          "src": "assets/upload-6ea4a917-69de-43b7-a8c5-13acd157c1b9.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "大楠公（建成小學校）"
+        },
+        {
+          "src": "assets/upload-164526ab-7703-4ea6-b07e-421725c99f92.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "乃木希典（老松公學校）"
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxuah85f",
+      "title": "銅像 之一",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "走在島都的街道、公園等地，便會發現各處矗立著銅像。這些銅像無不帶著古老的歲月痕跡，訴說著昔日的故事。然而，能夠映入一般大眾眼簾的銅像，大約只有十座左右，其餘則設置於學校校園內或其他特殊場所。\n\n當時的記者指出，許多人經過街頭的銅像時，大多只是匆匆走過，不曾特別留意。即使是少數注意到銅像的人，往往也只是稍作停留；至於剛來到臺灣的人，更是如此。他們頂多問上一句：「這是誰的銅像啊？」\n\n似乎日治時期的人們與現今不同，難以察覺在島都設置銅像的象徵作用與殖民性，今天就先簡單介紹在島都銅像們及其設置地點。",
+      "image": "assets/upload-8ee30414-7ee7-4201-9efe-b847392a24a8.webp",
+      "imageCredit": "《現存台日畫報》",
+      "images": [
+        {
+          "src": "assets/upload-8ee30414-7ee7-4201-9efe-b847392a24a8.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "兒玉將軍（新公園內）"
+        },
+        {
+          "src": "assets/upload-4b91dd03-4a07-4a0c-8c29-a1b773cd1c66.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "澤井市造（臺北第一消防組詰所）"
+        },
+        {
+          "src": "assets/upload-cb1050f8-8e5d-4ffe-bf5e-987d70f21af1.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "大島久滿次（臺北州廳前）"
+        },
+        {
+          "src": "assets/upload-5b6821ee-381d-4874-a58a-16789dedc942.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "佛里（Faurie）神父（植物園內）"
+        },
+        {
+          "src": "assets/upload-2a0783a7-8121-4bfe-8092-3a72520e89d2.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "祝辰巳（橢圓公園）"
+        },
+        {
+          "src": "assets/upload-3a631cbb-187e-4d80-922b-1ca484d68a08.webp",
+          "credit": "《現存台日畫報》",
+          "caption": "後藤新平（新公園內）"
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxuajwdm",
+      "title": "川施惡鬼",
+      "type": "article",
+      "category": "島都之河",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "川施惡鬼是為水死之人追福，於河中浮船或在河岸築壇行施餓鬼，儀式多行於夏季，在島都的艋舺、大稻埕、川端及明治橋附近皆曾舉行。\n\n如1911年艋舺，八甲庄的日蓮宗布教所照往年慣例，於下午6時自艋舺見晴樓旁河岸出發，開行往返大稻埕的船隻以施行川施餓鬼法要；乘船人數不限、任何人皆可自由參加。\n\n1921年的古亭庄川端，因即將開設水泳場，但因詭譎的河水，當年以至少10人溺斃，為了祭祀溺死者的靈魂，由擁有渡船場權利的臺北消防組主辦，決定於下午四點在該處盛大舉行「川施餓鬼」儀式(圖1、2)。\n\n儀式用的船內設置了祭壇，擺放了各種供品與供花(圖3)，本願寺與了覺寺的僧侶前來誦經(圖4)；古亭庄居民總代田中木仙宣讀了追悼文。\n而1936年的明治橋的川施惡鬼儀式，由各宗聯合的臺北佛教會主辦，為這些溺死者諸精靈舉行追弔川施餓鬼法會，配合御詠歌並舉辦燈籠流放活動，今年特別決定與追弔會結合，於下午7時一同舉行，作為慰靈活動的一環，還將放映活動寫真。",
+      "image": "assets/upload-3f75892b-2d3c-4c37-a380-92ce1dcd064d.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-3f75892b-2d3c-4c37-a380-92ce1dcd064d.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-bcdd7fae-ebac-47ab-b2e2-451f97a7e2ca.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-b10e4601-e5d9-4ce5-b09f-87d9a8e58b8c.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-25fccc5d-c9ff-4944-954d-95fc9bf5d36c.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxualxh8",
+      "title": "燈籠流",
+      "type": "article",
+      "category": "島都之河",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "你知道嗎! 日治時期島都的內地人也會在淡水河施放水燈!!\n每年7月15日夜晚是慣例的盂蘭盆節放水燈活動，新起町同志會將在淡水河第三水門舉行放水燈（燈籠流し），將會放流四百多盞的送魂火（送り火）與極樂船，延綿至遠處的下游，燈火映照在水面上，極為美觀(圖1、2)。而淡水河岸一帶呈現水洩不通的盛況。\n\n又如臺北明治橋畔的蜆茶屋，因適逢某人亡父的六週年忌辰，因此自下午七時起於該處舉辦法會，並舉行放水燈、施放煙火等活動來進行川施餓鬼，邀請了許多親朋好友前來，舉行了盛大的宴會。\n\n又如1925年臺北橋的通橋典禮當晚，自八點半開始舉行放水燈，浮放金魚、銀魚造型的水燈籠於河上；同時施放了數十發六寸大的煙火來增添熱鬧氣氛。",
+      "image": "assets/upload-17345fee-5b61-4c07-bdd7-f8ea959c2fce.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-17345fee-5b61-4c07-bdd7-f8ea959c2fce.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-eaaad117-ae9a-4e8e-818b-afa95de34e2b.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxuan1d1",
+      "title": "高爾夫球",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "臺灣的高爾夫球運動的濫觴最早可追溯至由日本人在1918年淡水創立在的臺灣高爾夫俱樂部(圖5、6)。但除了大規模的高爾夫球場，島都台北的街頭、郊外也出現了讓中上階層玩樂的迷你高爾夫球。\n\n1931年臺北川端高爾夫俱樂部所也在島都的川端設有高爾夫球場(圖2、4)，並向一般大眾全面開放！川端高爾夫球場甚至為了迎合納涼客，在夜間也開放穿著浴衣的結縭夫妻、上班族、佳人等前來遊樂打球(圖3)。\n\n而1931年在臺北醫院中，為豐富職員、看護婦等人的娛樂，院內醫師在醫院後庭設了迷你高爾夫，且以極為便宜的經費設置，如利用了OK繃的空罐、氧氣管的廢棄物等，共設有九個洞(圖1)。其中最難的球道關卡，是將球通過模仿解剖石膏像肚臍部位的地方，以及使用破網拍廢棄物的障礙處等，充滿了無厘頭的樂趣。\n\n延伸閱讀：\n林丁國，〈從日記資料析論日治時期臺日人士的體育活動〉，《運動文化研究》 22期 (2013/06) Pp. 73-118\n翁焜煌，〈台灣高爾夫運動草創時期之研究(1918~1938)〉，《大專高爾夫學刊》 1期 (2003/03) Pp. 1-8",
+      "image": "assets/upload-1ec874c0-8469-448c-bb3f-a6396bf78201.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-1ec874c0-8469-448c-bb3f-a6396bf78201.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-97c64270-56cd-42a6-8c18-f78a59963649.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-783a899d-828d-4c86-926f-6e13fa98a812.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-ed4e05ab-bb27-4e16-acf4-6a393b5fa491.webp",
+          "credit": "《大阪朝日新聞 台灣版》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-2e5970b8-401a-4d14-a2f7-9638b36ce98c.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-ed769760-a6c0-4449-b68d-c613341030fe.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxuaq4sc",
+      "title": "夜警",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "與城內方面閃爍霓虹燈的光明相比，通往遊廓的街道，在強風的籠罩下更顯寒冷黑暗，新富班冬防警戒所的萬華驛前的下崁公會事務所的村上、桑原、川島三君正紅著臉，剛結束第一次巡回，圍着方火鉢閒話家常。\n\n另一方面，鄰近西門町派出所的新起町夜警所(圖1)是由青年會主辦，每晚分成每組7人在此留守，夜會時還會供應拌飯等豐盛的餐點。會員們穿著青年會規定的卡其色大衣，提著寫有「新起青年會」字樣的弓張提燈，守護著這座城鎮。\n\n上述是島都冬季的「冬防夜警」情景，每年12月20日到2月10日進行夜間警戒的勤務。台北到了年底盜竊案多，火災也多，因此在設置了數個詰所，各有數名消防夫輪流值守，每兩人一組，從下午11點至凌晨3點共巡邏4次。他們拖著金棒在負責的管區內巡視，每到巡邏路線上的派出所便會在帳簿上蓋章，\n\n可謂是島都夜裡披星戴月的市民守衛!!",
+      "image": "assets/upload-c6ff5be2-5b14-45a8-bc9f-0207066d11fb.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-c6ff5be2-5b14-45a8-bc9f-0207066d11fb.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-995e9128-af73-42b6-930d-b73dee4c62f3.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-45bf2685-f1af-49df-8423-53449e7ee448.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-d382ee4b-983d-4957-9782-8a15fd202364.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxuarjyd",
+      "title": "遣返",
+      "type": "article",
+      "category": "島都戰事",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "隨著1937年日支事變全面爆發，為了返回支那本國的在臺支那人，掀起了申請旅卷下附的熱潮，其中大部分是人力車夫與日僱勞動者，他們將搭乘「大球」與「盛京」兩艘船，合計五百餘人相繼啟程返鄉。照片為在臺北市南國公司接受旅卷下附的這些支那人。",
+      "image": "assets/upload-923c9ba9-e0a1-490f-bca3-b72f0cc8fd9c.webp",
+      "imageCredit": "《大阪每日新聞 台灣版》",
+      "images": [
+        {
+          "src": "assets/upload-923c9ba9-e0a1-490f-bca3-b72f0cc8fd9c.webp",
+          "credit": "《大阪每日新聞 台灣版》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-mxuasgya",
+      "title": "蟲採",
+      "type": "article",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-19",
+      "summary": "",
+      "body": "在島都的夏日時節，徘徊於新公園、植物園，或是街道上植有大樹、草叢的地方，你能夠看到孩童手持繩網、竹籠和長竿，四處尋覓著蟬先生、蝶小姐的翩翩身影，甚至連大人也會回味童時記趣，結伴找尋呢!",
+      "image": "assets/upload-0530ee67-7151-4cab-8617-0ecfb79a48a4.webp",
+      "imageCredit": "《現存台日畫報》",
+      "images": [
+        {
+          "src": "assets/upload-0530ee67-7151-4cab-8617-0ecfb79a48a4.webp",
+          "credit": "《現存台日畫報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-d77941ad-b2fa-4bb5-a01a-5e754fd52759.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-217f84f5-cae2-4f96-82ee-d4d65a289921.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-a04e8563-250b-450a-a0c2-54bc5426de1f.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-1d8f83a1-7ae6-48ab-a7ba-5b64366533fe.webp",
+          "credit": "《大阪每日新聞 台灣版》",
           "caption": ""
         }
       ],
