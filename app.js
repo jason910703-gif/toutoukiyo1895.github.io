@@ -166,14 +166,25 @@ function home(restore){
    fillIfNeeded();
   },100);
  }
+ const backTop=document.createElement('button');
+ backTop.type='button';backTop.className='home-back-top';backTop.hidden=true;
+ backTop.title='回到頁首';backTop.setAttribute('aria-label','回到頁首');backTop.textContent='↑';
+ main.append(backTop);
+ const syncTop=()=>{backTop.hidden=scrollY<300};
+ backTop.onclick=()=>{
+  stopRestore();window.scrollTo({top:0,behavior:'instant'});lastY=0;
+  const heading=main.querySelector('h1');heading.tabIndex=-1;heading.focus({preventScroll:true});
+  syncTop();save();
+ };
+ syncTop();
  function onScroll(){
   if(scrollFrame)return;
   scrollFrame=requestAnimationFrame(()=>{scrollFrame=0;if(disposed)return;const y=scrollY;
    if(HS.shouldLoad({previousY:lastY,scrollY:y,sentinelTop:shortestBottom(),viewportHeight:innerHeight,remaining,restoring:restoringPosition,distance:HS.preloadDistance(innerHeight)}))loadMore(true);
-   lastY=y;clearTimeout(scrollTimer);if(!restoringPosition)scrollTimer=setTimeout(save,120)
+   syncTop();lastY=y;clearTimeout(scrollTimer);if(!restoringPosition)scrollTimer=setTimeout(save,120)
   });
  }
- function onReturn(ev){if(ev.persisted&&homeMemory){restoringPosition=true;const pos=homeMemory,anchor=[...results.querySelectorAll('.gallery-tile')].find(t=>t.dataset.recordId===pos.anchor);requestAnimationFrame(()=>window.scrollTo({top:anchor?Math.max(0,scrollY+anchor.getBoundingClientRect().top-pos.offset):pos.scroll||0,behavior:'instant'}));setTimeout(()=>{restoringPosition=false;lastY=scrollY},150)}}
+ function onReturn(ev){syncTop();if(ev.persisted&&homeMemory){restoringPosition=true;const pos=homeMemory,anchor=[...results.querySelectorAll('.gallery-tile')].find(t=>t.dataset.recordId===pos.anchor);requestAnimationFrame(()=>window.scrollTo({top:anchor?Math.max(0,scrollY+anchor.getBoundingClientRect().top-pos.offset):pos.scroll||0,behavior:'instant'}));setTimeout(()=>{restoringPosition=false;lastY=scrollY},150)}}
  function onClick(ev){if(ev.target.closest('.gallery-tile,.unpictured-record')){save();storePut(RETURN_KEY,true)}}
  main.addEventListener('click',onClick);window.addEventListener('resize',resize);window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('pagehide',save);window.addEventListener('pageshow',onReturn);
  update(true,!!cached);fillIfNeeded();

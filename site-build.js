@@ -51,6 +51,17 @@ function header(){return '<a class="skip" href="#main">跳到內容</a><header><
 const footer='<footer><div>'+brand+'<p>閱讀、收藏，重訪臺北的歷史。</p></div><div class="footer-links"><a href="index.html#museum">數位館藏</a><a href="index.html#magazines">主題雜誌</a><a href="index.html#map">歷史地圖</a><a href="index.html#about">館藏說明</a></div><small>館藏與地點以史料考證為準</small></footer>';
 const lightbox='<dialog id="lightbox"><button id="close-lightbox" aria-label="關閉照片">×</button><img alt=""><p></p></dialog>';
 const desc=r=>String(r.summary||r.body||r.title).replace(/\s+/g,' ').trim().slice(0,155);
+function seriesName(title){
+ const match=String(title||'').normalize('NFKC').trim().replace(/\s+/g,' ').match(/^(.+?)\s*之\s*(?:[一二三四五六七八九十百零〇兩]+|[0-9]+)$/u);
+ return match?match[1].trim():'';
+}
+function prioritize(list,title){
+ const key=seriesName(title);
+ if(!key)return list;
+ const same=[],other=[];
+ for(const x of list)(seriesName(x.title)===key?same:other).push(x);
+ return same.concat(other);
+}
 function recordPage(r,m){
  const ps=photos(r),p=ps[0],title=r.title+'｜島都浮世',canonicalURL=url(r.id),description=desc(r);
  const image=p&&assetPath(p.src)?BASE+p.src:'';
@@ -59,7 +70,7 @@ function recordPage(r,m){
  const meta='<title>'+esc(title)+'</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+esc(canonicalURL)+'"><meta property="og:type" content="article"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+esc(canonicalURL)+'">'+(image?'<meta property="og:image" content="'+esc(image)+'">':'')+'<meta name="twitter:card" content="summary_large_image">'+(r.demo?'<meta name="robots" content="noindex">':'')+'<script type="application/ld+json">'+json+'</script>';
  const fig=ps.map((p,i)=>'<figure><img src="'+esc(p.src)+'" alt="'+esc(p.caption||r.title+'・圖片 '+(i+1))+'" loading="'+(i?'lazy':'eager')+'"><figcaption class="caption">'+esc(p.caption||'')+' 圖片來源：'+esc(p.credit)+'</figcaption></figure>').join('');
  const associated=m.issues.filter(i=>i.recordIds.includes(r.id));
- const picks=m.records.filter(x=>x.id!==r.id&&!x.demo&&x.type==='article'&&photos(x).length).slice(0,6);
+ const picks=prioritize(m.records.filter(x=>x.id!==r.id&&!x.demo&&(x.type==='article'||(seriesName(r.title)&&seriesName(x.title)===seriesName(r.title)))&&photos(x).length),r.title).slice(0,6);
  const related=picks.length?'<section class="article-recommendations"><div class="section-head"><div><h2>繼續探索島都</h2></div></div><div class="recommendation-grid">'+picks.map(x=>'<a class="gallery-tile" href="records/'+esc(x.id)+'/index.html" aria-label="閱讀館藏：'+esc(x.title)+'"><div class="gallery-media"><img loading="lazy" src="'+esc(photos(x)[0].src)+'" alt=""></div><div class="gallery-info"><div class="gallery-meta">'+esc(x.category)+'</div><h3>'+esc(x.title)+'</h3></div></a>').join('')+'</div></section>':'';
  const content='<div class="wrap"><div class="breadcrumb"><a href="index.html#home">← 返回首頁</a>　·　<a href="index.html#museum">數位博物館</a> / '+esc(r.category)+'</div><div class="article-head"><div class="meta">'+esc(r.period||'')+'</div><h1>'+esc(r.title)+'</h1><p>'+esc(r.summary||'')+'</p></div><div class="article-layout"><article class="static-article">'+fig+'<div class="prose">'+esc(r.body)+'</div></article><aside class="aside"><h3>館藏資訊</h3><dl><dt>館藏編號</dt><dd>'+esc(r.id)+'</dd><dt>分類</dt><dd>'+esc(r.category)+'</dd><dt>收錄日期</dt><dd>'+esc(r.date)+'</dd><dt>史料來源</dt><dd>'+esc(r.source||'尚未填寫')+'</dd><dt>參考文獻</dt><dd class="prose">'+esc(r.references||'尚未填寫')+'</dd></dl>'+associated.map(i=>'<p><a href="index.html#issue/'+esc(i.id)+'">'+esc(i.title)+'</a></p>').join('')+'</aside></div>'+related+'</div>';
  return '<!doctype html>\n<!-- 島都浮世自動產生；請從館藏資料更新。 -->\n<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="../../">'+meta+'<link rel="stylesheet" href="style.css"><script src="data/catalog.js" defer></script><script src="home-state.js" defer></script><script src="records/manifest.js" defer></script><script src="app.js" defer></script></head><body data-static-record="'+esc(r.id)+'">'+header()+'<main id="main" tabindex="-1">'+content+'</main>'+footer+lightbox+'</body></html>\n';

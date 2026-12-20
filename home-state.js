@@ -50,6 +50,17 @@ function needsRestore({hasMemory,previousPage,navType,returnToken,explicitReturn
 // The threshold is checked on actual downward movement; restoring is not scrolling.
 function shouldLoad({previousY,scrollY,sentinelTop,viewportHeight,remaining,restoring,distance=350}){return remaining>0&&!restoring&&scrollY>previousY&&sentinelTop<=viewportHeight+distance}
 function shouldFill({scrollHeight,viewportHeight,remaining,restoring}){return remaining>0&&!restoring&&scrollHeight<=viewportHeight+2}
-function recommend(items,id,hasCover,limit=6,random=Math.random){const seen=new Set([id]);const eligible=items.filter(r=>{if(seen.has(r.id)||r.demo||r.type!=='article'||!hasCover(r))return false;seen.add(r.id);return true});return shuffle(eligible,hasCover,null,random).slice(0,limit)}
+function seriesName(title){
+ const match=String(title||'').normalize('NFKC').trim().replace(/\s+/g,' ').match(/^(.+?)\s*之\s*(?:[一二三四五六七八九十百零〇兩]+|[0-9]+)$/u);
+ return match?match[1].trim():'';
+}
+function prioritize(list,title){
+ const key=seriesName(title);
+ if(!key)return list;
+ const same=[],other=[];
+ for(const x of list)(seriesName(x.title)===key?same:other).push(x);
+ return same.concat(other);
+}
+function recommend(items,id,hasCover,limit=6,random=Math.random){const current=items.find(x=>x.id===id),key=seriesName(current?.title);const seen=new Set([id]);const eligible=items.filter(r=>{if(seen.has(r.id)||r.demo||(r.type!=='article'&&!(key&&seriesName(r.title)===key))||!hasCover(r))return false;seen.add(r.id);return true});return prioritize(shuffle(eligible,hasCover,null,random),current?.title).slice(0,limit)}
 return{BATCH,GAP,COVER_DIMENSIONS,validSize,coverHeight,preloadDistance,nextLimit,balanceBatch,shuffle,restore,columns,visible,needsRestore,shouldLoad,shouldFill,recommend};
 });
