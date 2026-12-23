@@ -323,3 +323,18 @@ dialog p { margin-top: 8px; font-size: .85rem; }
 .home-back-top[hidden]{display:none}
 .home-back-top:hover,.home-back-top:focus-visible{background:var(--accent);color:#191a19}
 .home-back-top:focus-visible{outline:3px solid white;outline-offset:3px}
+
+/* V4.4 圖片操作限制，不阻擋點擊、縮放與滑動。 */
+img,.gallery-tile,.article-image,.photo-thumb,.record-image,.editor-photo-preview {
+ -webkit-touch-callout:none;
+ -webkit-user-drag:none;
+}
+img { -webkit-user-select:none;user-select:none }
+.image-use-note {
+ position:fixed;bottom:calc(5rem + env(safe-area-inset-bottom,0px));left:50%;
+ transform:translateX(-50%);z-index:5000;width:max-content;max-width:88vw;
+ background:#191a19f5;border:1px solid #998361;color:#f4e4c5;
+ padding:12px 18px;border-radius:6px;box-shadow:0 4px 22px #0006;
+ font-size:.9rem;line-height:1.6;pointer-events:none;text-align:center;
+}
+.image-use-note[hidden]{display:none}

@@ -305,3 +305,39 @@ document.querySelector('#lightbox').addEventListener('click',ev=>{if(ev.target==
 document.querySelector('.skip').addEventListener('click',ev=>{ev.preventDefault();main.focus();main.scrollIntoView()});
 if(staticRecord)document.addEventListener('click',ev=>{const link=ev.target.closest('a');if(link&&link.getAttribute('href')==='index.html#home'&&storeGet(RETURN_KEY)&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&ev.button===0)storePut(EXPLICIT_RETURN,true)});
 window.addEventListener('hashchange',route);route();
+// V4.4 image guard: delegated handlers also cover dynamically added images.
+;(()=>{
+ const area='img,.gallery-tile,.article-image,.photo-thumb,.record-image,.editor-photo-preview';
+ const inImage=t=>!!t?.closest?.(area);
+ let timer,notice;
+ function explain(){
+  if(!notice){
+   notice=document.createElement('div');
+   notice.className='image-use-note';
+   notice.setAttribute('role','status');
+   notice.textContent='請勿擅自複製或儲存圖片。使用前請查閱圖片來源與授權。';
+  }
+  const host=document.querySelector('dialog[open]')||document.body;
+  if(notice.parentNode!==host)host.append(notice);
+  notice.hidden=false;
+  clearTimeout(timer);timer=setTimeout(()=>notice.hidden=true,2400);
+ }
+ function block(ev){ev.preventDefault();explain()}
+ document.addEventListener('contextmenu',ev=>{if(inImage(ev.target))block(ev)},true);
+ document.addEventListener('dragstart',ev=>{
+  if(inImage(ev.target)||ev.target.closest?.('a')?.querySelector('img'))block(ev);
+ },true);
+ document.addEventListener('copy',ev=>{
+  if(ev.target.closest?.('input,textarea,[contenteditable]'))return;
+  const sel=window.getSelection();
+  if(!sel||sel.isCollapsed){if(inImage(ev.target))block(ev);return}
+  for(let i=0;i<sel.rangeCount;i++){
+   const fragment=sel.getRangeAt(i).cloneContents();
+   if(fragment.querySelector('img')){
+    ev.preventDefault();
+    if(ev.clipboardData)ev.clipboardData.setData('text/plain',sel.toString());
+    explain();return;
+   }
+  }
+ },true);
+})();
