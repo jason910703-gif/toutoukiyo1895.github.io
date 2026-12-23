@@ -338,3 +338,18 @@ img { -webkit-user-select:none;user-select:none }
  font-size:.9rem;line-height:1.6;pointer-events:none;text-align:center;
 }
 .image-use-note[hidden]{display:none}
+
+/* V4.5 — image credit and reading directory */
+.cover-img { position:relative }
+.island-mark {
+ position:absolute;transform:translateX(-100%);z-index:2;pointer-events:none;
+ color:white;opacity:.38;font:600 12px/1.25 "Noto Serif TC","PMingLiU",serif;
+ letter-spacing:.1em;white-space:nowrap;text-shadow:0 1px 2px #000,0 0 3px #000;
+ user-select:none;
+}
+.draft-panel {margin-bottom:18px;padding:14px 16px;background:var(--surface);border-left:3px solid var(--accent);font-size:.94rem}
+#draft-actions {margin-top:10px}
+.archive-list section {border-top:1px solid var(--line);padding:26px 0}
+.archive-list ul {list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));padding:0;gap:6px 20px}
+.archive-list li a {display:block;padding:10px 0}
+.about-text a,.archive-list a {color:var(--accent)}

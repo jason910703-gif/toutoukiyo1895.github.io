@@ -284,7 +284,7 @@ function mapView(id){
  getLeaflet().then(L=>{if(!active||!L)return;mapElm.hidden=false;leaf=L.map(mapElm).setView([25.043,121.511],14);tileLayer=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(leaf);tileLayer.once('tileload',()=>{if(active){fallback.hidden=true;status.textContent='現代地圖底圖：OpenStreetMap。歷史點位以館藏考證資料為準。'}});tileLayer.on('tileerror',()=>{if(active&&!fallback.hidden){mapElm.hidden=true;status.textContent='現代地圖未載入，現顯示離線點位示意圖。'}});tileLayer.on('tileload',()=>{if(active){mapElm.hidden=false;fallback.hidden=true;leaf.invalidateSize({pan:false})}});markerGroup=L.layerGroup().addTo(leaf);render();if(located.length>1)leaf.fitBounds(located.map(r=>[r.location.lat,r.location.lng]),{padding:[40,40],maxZoom:16});const o=window.CATALOG.mapOverlay; if(o&&safeImg(o.image)&&Array.isArray(o.bounds)){overlayLayer=L.imageOverlay(safeImg(o.image),o.bounds,{opacity:.75,attribution:e(o.credit||'歷史圖資')});document.querySelector('#historic-layer').onchange=ev=>ev.target.checked?overlayLayer.addTo(leaf):overlayLayer.remove()} }).catch(()=>{if(active)status.textContent='目前離線：使用點位示意圖（非精確歷史地圖）。'});
  cleanup=()=>{active=false;if(leaf)leaf.remove()};
 }
-function about(){main.innerHTML='<div class="wrap">'+head('ABOUT','關於島都浮世','以臺北的都市歷史、庶民生活與文化記憶為中心。')+'<div class="about-text"><h2>我們如何呈現歷史</h2><p>數位博物館以文章、影像與史料為獨立館藏；浮世雜誌將館藏編輯成主題專題；歷史地圖以經考證的空間位置串聯原始資料。三者共用同一套館藏資料，不重複維護內容。</p><h2>史料與圖像</h2><p>初始內容是功能與版面示範，尚未匯入正式的島都浮世文章。AI 示意插畫並非歷史照片；所有正式圖片須另核對典藏與使用權。示範點位不得當作研究地圖。</p><h2>社群</h2><p><a class="btn" href="https://www.threads.net/@toutoukiyo1895" target="_blank" rel="noopener">Threads · @toutoukiyo1895 ↗</a></p></div></div>'}
+function about(){main.innerHTML="<div class=\"wrap\"><div class=\"page-title\"><div class=\"eyebrow\">TOUTOUKIYO · 1895—1945</div><h1>關於島都浮世</h1><p>從街角的冰屋、沿街叫賣的行商，到車站裡的出札孃，島都浮世透過歷史影像、報刊與文獻，帶你走進 1895 至 1945 年的臺北。</p></div><div class=\"about-text\"><h2>從一張照片開始</h2><p>一杯花生賣多少錢？沒有家用冰箱的年代，誰把冰送到店家？翻閱日治時期的臺北街景，我們把目光從建築移向街上的人，追索他們怎麼工作、移動，又在哪裡消磨閒暇。</p><h2>三種逛法</h2><p>從<a href=\"index.html#home\">影像牆</a>隨機遇見一張照片，到<a href=\"archive.html\">館藏目錄</a>按主題尋找文章，或跟著<a href=\"index.html#magazines\">浮世雜誌</a>的選篇順序閱讀。</p><h2>照片從哪裡來？</h2><p>讀圖時，請留意影像拍攝的時代、取景與原刊物的立場。照片下方列有圖像來源，相關史料與參考文獻可在館藏資訊中查閱。角落的「島都浮世」標示網站名稱，圖像使用請查閱原典藏單位的授權條件。</p><p>若你認得照片中的人物或地點，歡迎附上文章連結與線索，透過 <a href=\"https://www.threads.net/@toutoukiyo1895\" rel=\"noopener\" target=\"_blank\">Threads @toutoukiyo1895</a> 與我們聯絡。</p></div></div>"}
 function notFound(){main.innerHTML='<div class="wrap"><h1>找不到此館藏</h1><p><a href="#museum">回到數位博物館</a></p></div>'}
 function route(){
  if(cleanup){cleanup();cleanup=null}
@@ -296,7 +296,7 @@ function route(){
  const handlers={home:()=>home(restoring),museum,record,magazines:magazine,issue,map:mapView,about};
  (Object.hasOwn(handlers,p)?handlers[p]:notFound)(id);
  if(staticRecord)main.querySelectorAll('a[href^="#"]').forEach(a=>a.setAttribute('href','index.html'+a.getAttribute('href')));
- document.title=(p==='home'?'島都浮世':({museum:'數位博物館',magazines:'浮世雜誌',map:'歷史地圖',about:'關於',record:records.find(r=>r.id===id)?.title,issue:issues.find(r=>r.id===id)?.title}[p]||'館藏')+'｜島都浮世');
+ document.title=(p==='home'?'島都浮世｜日治臺北的街道、職業與日常生活':({museum:'數位博物館',magazines:'浮世雜誌',map:'歷史地圖',about:'關於',record:records.find(r=>r.id===id)?.title,issue:issues.find(r=>r.id===id)?.title}[p]||'館藏')+'｜島都浮世');
  if(!restoring)window.scrollTo({top:0,behavior:'instant'});
  previousPage=p;
 }
@@ -304,6 +304,7 @@ document.querySelector('#close-lightbox').onclick=()=>document.querySelector('#l
 document.querySelector('#lightbox').addEventListener('click',ev=>{if(ev.target===ev.currentTarget)ev.currentTarget.close()});
 document.querySelector('.skip').addEventListener('click',ev=>{ev.preventDefault();main.focus();main.scrollIntoView()});
 if(staticRecord)document.addEventListener('click',ev=>{const link=ev.target.closest('a');if(link&&link.getAttribute('href')==='index.html#home'&&storeGet(RETURN_KEY)&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&ev.button===0)storePut(EXPLICIT_RETURN,true)});
+if(staticRecord)document.querySelectorAll('a[href="index.html#about"]').forEach(a=>a.setAttribute('href','about.html'));
 window.addEventListener('hashchange',route);route();
 // V4.4 image guard: delegated handlers also cover dynamically added images.
 ;(()=>{
@@ -340,4 +341,29 @@ window.addEventListener('hashchange',route);route();
    }
   }
  },true);
+})();
+
+// Position the display mark on the photograph, excluding any letterboxing.
+;(()=>{
+ const selector='.gallery-media img,.record-image img,.cover-img img,.article-image img,#lightbox img';
+ function place(img){
+  if(!img.matches(selector))return;
+  const host=img.parentElement;
+  let mark=host.querySelector(':scope > .island-mark');
+  if(!img.naturalWidth||img.hidden||img.clientWidth<90){if(mark)mark.hidden=true;return}
+  if(!mark){mark=document.createElement('i');mark.className='island-mark';mark.setAttribute('aria-hidden','true');mark.textContent='島都浮世';host.append(mark)}
+  const w=img.clientWidth,h=img.clientHeight;
+  const scale=Math.min(w/img.naturalWidth,h/img.naturalHeight);
+  const fit=getComputedStyle(img).objectFit==='contain';
+  const dx=fit?(w-scale*img.naturalWidth)/2:0,dy=fit?(h-scale*img.naturalHeight)/2:0;
+  mark.hidden=false;
+  mark.style.top=(img.offsetTop+dy+8)+'px';
+  mark.style.left=(img.offsetLeft+w-dx-9)+'px';
+  mark.style.fontSize=Math.min(15,Math.max(10,(w-2*dx)*.032))+'px';
+ }
+ const observer=typeof ResizeObserver==='function'?new ResizeObserver(entries=>entries.forEach(x=>place(x.target))):null;
+ function watch(img){if(img.matches(selector)){observer?.observe(img);place(img)}}
+ document.addEventListener('load',ev=>{if(ev.target instanceof HTMLImageElement)watch(ev.target)},true);
+ document.querySelectorAll(selector).forEach(watch);
+ if(!observer)window.addEventListener('resize',()=>document.querySelectorAll(selector).forEach(place));
 })();
