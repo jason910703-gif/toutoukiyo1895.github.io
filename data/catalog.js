@@ -4795,6 +4795,121 @@ window.CATALOG = {
       "tags": [],
       "location": null,
       "demo": false
+    },
+    {
+      "id": "record-my2u0vsy",
+      "title": "金紙店",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-25",
+      "summary": "",
+      "body": "當時台北販賣金紙、銀紙的店舖(圖1、2)，多在廟會旁或街頭擺攤，相關紀錄並不多。但你曾想過這些金紙都是從哪來的呢？\n\n1919年的報導指出，台北本島人供祭祀禮拜使用的金銀紙，多數自對岸輸入，其輸入額多至二、三百萬圓的鉅額。\n\n然而大稻埕的本島人有志之士，為求多少能在島內製造供應，抵制外來輸入品，先前便將大稻埕、艋舺一帶的金銀紙製造業者(1912年有84戶)合併改組為公司型態，並籌劃設立「臺灣金紙株式會社」，在1919年宣告成立，並由陳天來出任社長，於大稻埕建昌後街執業。其原料全數由嘉義的竹材製紙會社供應。",
+      "image": "assets/upload-6cb5227a-8e8d-4190-a36f-8f86c6a52b74.webp",
+      "imageCredit": "《臺灣紹介最新寫真集》，1931",
+      "images": [
+        {
+          "src": "assets/upload-6cb5227a-8e8d-4190-a36f-8f86c6a52b74.webp",
+          "credit": "《臺灣紹介最新寫真集》，1931",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-e98bbd7b-c649-49f6-8a8b-bb30473c8c67.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-my2u2gq8",
+      "title": "聖誕節",
+      "type": "photo",
+      "category": "日常生活",
+      "period": "",
+      "year": null,
+      "date": "2026-12-25",
+      "summary": "",
+      "body": "",
+      "image": "assets/upload-ad5f8e93-d178-4ac3-b913-7bc1cff90b89.webp",
+      "imageCredit": "《台灣日日新報》",
+      "images": [
+        {
+          "src": "assets/upload-ad5f8e93-d178-4ac3-b913-7bc1cff90b89.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "裝飾聖誕樹"
+        },
+        {
+          "src": "assets/upload-ab893518-f707-43ff-8d55-fa43abe75426.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "裝飾聖誕樹"
+        },
+        {
+          "src": "assets/upload-c28b77c2-e661-494b-b437-dd5c9e1fa8bd.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "買聖誕禮物(有聖誕老人公仔跟小木屋模型欸!!)"
+        },
+        {
+          "src": "assets/upload-6f7d4dde-4af5-4af3-adbb-4e8b802abcd5.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "買聖誕禮物(有聖誕老人公仔跟小木屋模型欸!!)"
+        },
+        {
+          "src": "assets/upload-cb0e5c89-7378-41ae-bd9b-7f8020a60857.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "台北市城內店鋪內的聖誕店頭裝飾"
+        },
+        {
+          "src": "assets/upload-960a7334-e3e3-416c-85c3-337bb7884958.webp",
+          "credit": "《台灣日日新報》",
+          "caption": "日本基督教會臺北支部初等科學童的聖誕「晚禱（夕の祈り）」活動"
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
+    },
+    {
+      "id": "record-my2u5rc1",
+      "title": "蛇族研究所",
+      "type": "article",
+      "category": "庶民職業",
+      "period": "",
+      "year": null,
+      "date": "2026-12-25",
+      "summary": "",
+      "body": "在臺北經營蛇皮細工業的宮島龍華氏(圖3)，1925年在市內投資3,500圓創設「日本蛇族研究所」(圖1)，不僅飼育日本的毒蛇，連臺灣最難捕捉的毒蛇也計畫一併飼育，同時據說還會飼育蛙類；作為飼育活蛇的場所(圖2)，這不僅在本島，甚至在日本也是史無前例的嘗試——這對於毒蛇研究人員而言，想必能帶來極大的助益與利益。\n\n在設置蛇族研究所前，宮島龍華在蛇皮製作所位在大稻埕太平町六丁目稻江醫院後方的一棟小房子裡，在那裡每天進行毒蛇剝皮等作業，穿過這裡的門，右側有一間罩著金網的蛇舍，裡面分類飼養著臺灣龜殼花、臺灣眼鏡蛇、雨傘蛇、錦蛇、花浪蛇；一旁則有一個大型金網籠，裡面裝滿了像粗繩般糾纏在一起的赤背山米拉與青竹絲，據說光是這個籠子裡就有五百隻之多。\n\n接著走進作業室，裡面有內地人技師正將死蛇的頸部高高吊起並剝下蛇皮。只見他們毫不費力地「刷——」一聲俐落地剝下皮來，將皮與肉分開，取出內臟後進行乾燥，接著進行鞣製，最後撐開製成手杖或錢包。可見，宮島龍華正綁著頭巾、全力拼搏地希望能將這些產品輸出到海外去。",
+      "image": "assets/upload-49f6155d-d47d-4b1f-9500-808752a4a627.webp",
+      "imageCredit": "《台北市大觀》，1931",
+      "images": [
+        {
+          "src": "assets/upload-49f6155d-d47d-4b1f-9500-808752a4a627.webp",
+          "credit": "《台北市大觀》，1931",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-c2412504-60d9-4e92-b0ed-22f89c57a6a7.webp",
+          "credit": "《台北市大觀》，1931",
+          "caption": ""
+        },
+        {
+          "src": "assets/upload-050e0cd2-b17f-4654-9768-b16cd83fe5d6.webp",
+          "credit": "《台灣日日新報》",
+          "caption": ""
+        }
+      ],
+      "source": "",
+      "references": "",
+      "tags": [],
+      "location": null,
+      "demo": false
     }
   ],
   "issues": [
