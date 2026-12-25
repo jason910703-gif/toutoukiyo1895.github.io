@@ -1,4 +1,6 @@
 'use strict';
+const siteNav=document.querySelector('header nav');
+if(siteNav&&!siteNav.querySelector('[data-nav="books"]'))siteNav.querySelector('[data-nav="about"]')?.insertAdjacentHTML('beforebegin','<a href="books.html" data-nav="books">研究書櫃</a>');
 const {records,issues}=window.CATALOG;
 const main=document.querySelector('main');
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

@@ -1,0 +1,17 @@
+島都浮世 V4.7｜由 V4.6 或 V4.6.1 升級
+
+先保留舊 books-update.zip。此包沒有 books-data.js、館藏或封面。
+將 book-editor.html、book-editor.js、book-storage.js 放在原本 index.html 同一層，取代舊編輯頁與程式。測試檔可一併合併。
+請用電腦版 Edge 或 Chrome 開本機 book-editor.html。舊版 README 的書櫃發布步驟改為下列方式。
+
+救回舊資料
+展開「救回舊書目或備份」，選取原始 books-update.zip（不要解壓或重新壓縮，限 80 MB）。
+匯入會以整份清單取代預覽，不會合併。核對本數、書名、封面後才儲存。若內容有誤且尚未儲存，可重新開啟編輯室回到磁碟版本。
+
+日常操作
+編輯書目後按「儲存書櫃到本機」，選含 index.html、books.html 和 data 的網站根目錄，允許瀏覽器編輯檔案。
+可先「暫存這本，繼續編輯」多本再一起儲存。刪書也要按儲存才生效。
+原書目有備份後才寫新封面，最後寫 books-data.js。舊封面保留。
+若 .gitignore 包含 .local-backups/，備份在該目錄，否則保存在本機同一瀏覽器同一路徑的儲存空間，只留最近一版。可從「救回舊書目或備份」載入。
+看到「已寫入」後重整本機 books.html 查看。用 GitHub Desktop 檢查書目、封面及程式變更，不要提交備份，確認後 Commit、Push。
+若系統拒絕寫入，請保留分頁及備用 ZIP，不要關閉 Windows 安全防護。
